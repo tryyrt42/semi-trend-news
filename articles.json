@@ -1,5 +1,61 @@
 [
   {
+    "company": "NVIDIA",
+    "title": "엔비디아 동남아 출하 중단…대만 AI 서버 생산 분산 전략 시험대 - 초이스스탁US",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XXzRfRkJlc19COVp3ZFhwVGJDT0s4WFN4OE1WakIwV0liU1FCSWFRRG03OVp5WGVuWXAxQ2dfZDZ4VTNRV2lSd3pCcjNPb2lWNVZScHMtZ09sUkhJRTBQVUIySUhacHJaSXgtcUxQdDRabUoteHJoNkx1dHJYZw?oc=5",
+    "published": "2026-11-29 04:03",
+    "timestamp": 1795892595,
+    "summary": "엔비디아가 동남아 지역으로의 칩 출하를 중단했다. 대만 AI 서버 생산 분산 전략이 시험대에 올랐다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "엔비디아, 블랙웰 中 유입 논란에 3900억달러 공급약정 부담 주목 - 글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHluV01SamFGQ0dxc2Q1R09Wck5QQUtqYWRvMnppeWNSa0d3VWNNWHc1WnJWdWJ3aTJiSnNNb0I5QW1tNVlOM09NWUtXenZIeDVVUzZNRngyYmFaMmFjQUR5cTV0MVpGck5hN0xpajlueGs3Ym5wYVA2QkRUSlB3UEdyb1dKdjdO?oc=5",
+    "published": "2026-11-29 03:00",
+    "timestamp": 1795888800,
+    "summary": "엔비디아의 블랙웰 칩이 중국으로 유입되었다는 논란이 제기되었다. 이로 인해 3900억 달러 규모의 공급 약정 부담이 주목받고 있다."
+  },
+  {
+    "company": "Intel",
+    "title": "인텔 코어 i9 13900K와 RTX 5060 Ti를 사용한 Grand Theft Auto VI PC 버전에서 20 FPS의 불안정한 프레임 속도가 나타났습니다. - GameGPU",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQnNuSElwc1RjMjFrRnhFbUZJVTVCQi12NlNEVEFtc21JRHhkNW9sTU9peFdfN1JJOGx6Uzg3cEFqTkpYTlExNmdRaWFtaTlUUGlMazJkTVlyZUYxM3JFU2tCVU5KMGpMdF9nWlNfcXhyTExEaGVGeVZialpJSnpPbTBKLVNOVFptbkdOc3VJNGIteF9CckhzUFhDNUVRTmZESmQ4czNVc0xwNlRxNVJPQlh6ZjhpVTdob0RYdEtrWU1PUXBmVnc?oc=5",
+    "published": "2026-11-29 00:21",
+    "timestamp": 1795879271,
+    "summary": "인텔 코어 i9 13900K와 RTX 5060 Ti를 조합한 PC 환경에서 Grand Theft Auto VI 구동 시 20 FPS의 불안정한 프레임 속도가 확인되었습니다."
+  },
+  {
+    "company": "TSMC",
+    "title": "TSMC가 중국산 반도체 판매에 대한 규제를 강화하여 샤오미와 오포에 영향을 미칠까요? - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2Rvc2p1d0RDRU1KNWJDNDdSUTFOa3RFcDh0b2t3SGFyQWs4by1qSjhyUUFyZmVlTVNKSGlLcXNhQzR3Vnp6NVJ2ZGVNcG5DYkxYaTdHUFpCQ3dackFid1FrLUdCNkJ0eEZaMGZCQXlSOVh6eUFENmlHRTVwVG95Zm5HU2lkZGRENXBZ?oc=5",
+    "published": "2026-11-28 23:56",
+    "timestamp": 1795877793,
+    "summary": "TSMC가 중국산 반도체 판매 규제를 강화함에 따라 샤오미와 오포에 미칠 영향이 주목된다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "'젠슨 황 불륜 상대' 연계 중국 시설에서 엔비디아 최첨단 칩 발견 - YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTRlM1blVzNEZZTnBJdnlVTWZUTFQwTTI5RDloTUh6UFpCTGF1N1VPa0dRd3Ftc19KVUZtOEUwT1dWazlQQXVpTmg2VzRPeWloSktFdDloTFZaY0h2RXc?oc=5",
+    "published": "2026-11-28 22:32",
+    "timestamp": 1795872720,
+    "summary": "젠슨 황과 연계된 중국 시설에서 엔비디아의 최첨단 칩이 발견되었다."
+  },
+  {
+    "company": "Google",
+    "title": "머스크, 구글과 AI 동맹 확대 가능성 시사…스페이스X 연산 사업 몸집 키운다. - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rN1gzOVoyM01EcU4tQXBPMGtlT1dvNHhHQVRYNnR0VmNnNU1ka1ppeE9HUWJ0UlF2ZVprUUNxWGNlUl82QTRqQnZNOVRXSFRFeEhEMzZ5Mzh6aUZRbEFMLVcyemt6UQ?oc=5",
+    "published": "2026-11-28 21:02",
+    "timestamp": 1795867333,
+    "summary": "머스크가 구글과의 AI 동맹 확대 가능성을 시사했다. 이를 통해 스페이스X의 연산 사업 규모를 확대할 계획이다."
+  },
+  {
+    "company": "Apple",
+    "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVFNyTVlUQXhVdVNYU2ctTXg4a0x5NEhVaVlIUk8yU2s4Y0Q1NkVTb1FuQkpZc1B0a1dJdS1qRklmTmxkV3kyRlRtb2tjWWxndlFwdGxNcHVRWXBIUEpDSHVoQmhtMTdHbkpDb0ZXWm5Nelh2MFhHS0h1WVNuZl9CelZsQVNoRmpmZVBaeXJrdFlfYkVDbWlaZzRFbHhmNkx6TzRQNWUzQzBjaG5mbkNHNnZvWQ?oc=5",
+    "published": "2026-11-28 18:33",
+    "timestamp": 1795858425,
+    "summary": "트럼프의 새로운 관세 정책이 대만을 타격했으나 반도체 부문은 제외되었다. 이는 TSMC와 애플에 긍정적인 소식이다."
+  },
+  {
     "company": "TSMC",
     "title": "삼성전자 46조 온양 HBM 공장 착공에 TSMC 일감 늘어나는 이유…AI 칩 분업 구조 - 글로벌이코노믹",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSmlnT3NGUXVBeTN1RVRrMWxoemdobnBCeHNDakRIY09PQzRWZHJ0QzV1Z2NXVkJ4UUg3Ry1md0NZS2xWMnVmOTVxNWpzb0htOEhKUjNXeDZOMkMxLUZLbEl5bUpha2ZxUURzSXpUcGUzSmw0amFHTjlESUJNVUdEcVh2enpJbWJy?oc=5",
@@ -166,14 +222,6 @@
     "published": "2026-11-28 01:32",
     "timestamp": 1795797141,
     "summary": "엔비디아가 AI 칩이 탑재된 서버의 동남아 4개국 배송을 금지했다는 보도가 나왔다."
-  },
-  {
-    "company": "Apple",
-    "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTWtERm05T0RmMVFzTldYdnlib2M5TEFKdG14ZFdUX0lxcHdFZ0x4QXR3NmJ6TWgtMXpfbUVHTFBzaGNUd2dva1kwV0I2NkZPSkViVXJDdHFWMXU2Wjd3TUZJd2JtQU1od29ud1FaOUoxQ2ZVaDNwaVRSWFZaN2QtQzZVZUpOUVBidUxpY3FDLVJGbHZCQ19waWpHQXVhcnlxU3FVdkFTRDIybDBkSlJVbl9FYzM?oc=5",
-    "published": "2026-11-28 00:22",
-    "timestamp": 1795792950,
-    "summary": "미국의 새로운 관세 정책이 대만을 타격했으나 반도체 분야는 제외되었다. 이는 TSMC와 Apple에 긍정적인 소식이다."
   },
   {
     "company": "Amazon",
@@ -672,22 +720,6 @@
     "summary": "미국의 반도체 규제로 인해 아시아 지역의 AI 대출에 차질이 발생하며 엔비디아 협력사도 영향을 받고 있다."
   },
   {
-    "company": "NVIDIA",
-    "title": "젠슨 황, 엔비디아 사장·CEO·이사로 만장일치 복귀 - 국제뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndUNObnBZc2tZSU91amxBLUZWMnZTUzFVV1MyXzJKNUNkaGRwdmJEd0hVZEtVcVV1YkhTbW5uQzg0OHV5aWEzX1R2Q0Q1SjcwTUNuMlJkZWZyTGJ6WlZGc2lNeGZmT2Q0bkRFdDJR?oc=5",
-    "published": "2026-11-27 01:09",
-    "timestamp": 1795709364,
-    "summary": "젠슨 황이 엔비디아의 사장, CEO, 이사직으로 만장일치 복귀했다."
-  },
-  {
-    "company": "NVIDIA",
-    "title": "美 수출 통제… 中 암시장서 엔비디아 GPU 거래 - 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzh4N0hwemJCWnk2U0hvc3JoWEVhaElEbHVNUmgzMDhCTmZlNTlsS0xtaTRESXRxekRmclFMWWlWTWdkRVRHV2pNaHVuVGotUm9QYWxfUk85WWpkdDY2Z18ybXBkNVVCbzdteGc4RWhiSDljd05uTldwc09YTGlKZXYyWQ?oc=5",
-    "published": "2026-11-27 00:34",
-    "timestamp": 1795707240,
-    "summary": "미국의 수출 통제에도 불구하고 중국 암시장에서 엔비디아 GPU가 거래되고 있다."
-  },
-  {
     "company": "AMD",
     "title": "AMD Radeon Vega 8은 무손실 스케일링 프레임 생성기를 최대 220 FPS로 작동시킵니다. - GameGPU",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMm15TkY3QWlyelZiazhicVF6RVJZVTJNWjVnUUl6SlN0cmFUNl9sZ2pJcnRHVm9POUdwX0JSd0lJcXFBTk9GaEExYVo4amYxbnQ2VUo1ZGVhWWVoUk9aUklRc3l4MDhwS0RXQVZWZVEwVUdlRmt0UTV2bmNNd1R0VWxEbUhpeXVRR2hhV2pBVmpOdHU5djFjTWFGY2F3eU12eVJVZzkyQ1FUUktTM3J6VWx0NE5aZDlsVFh2V0xpQ3gyRzZabW9B?oc=5",
@@ -726,14 +758,6 @@
     "published": "2026-11-26 20:00",
     "timestamp": 1795690800,
     "summary": "구글이 엔비디아의 CUDA 생태계가 가진 시장 지배력을 극복하기 위한 전략을 추진하고 있다. 이를 통해 반도체 및 AI 칩 시장에서의 영향력 확대를 노린다."
-  },
-  {
-    "company": "NVIDIA",
-    "title": "엔비디아 출하 중단, AI 랠리 지연 위협 - CoinDesk",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejVuTFk3aVFoTk1ucEZDT2llY3E3N0JRZE80TFFRbkVEM01yWVdnZEZTUlR4RU9PVDJzMmw1SWdfdU1XLVVNZUJXWi1wWm82WmR6SjVZUVZDdnp2ZW8xVHFTd0lfdk9RNXNQbUd0OUJSQWZOX0RNbHJHVldWU1RONHgwbmI0VVVudXc5WkZtMmJCSmpaaWNWdUlLdnAtczgtbi16WGdXMUlWMU1hTk5IOHBsamRqRkIy?oc=5",
-    "published": "2026-11-26 19:56",
-    "timestamp": 1795690568,
-    "summary": "엔비디아의 출하 중단 조치로 인해 AI 랠리가 지연될 위기에 처했다."
   },
   {
     "company": "AMD",
@@ -2296,14 +2320,6 @@
     "summary": "마벨이 루멘텀을 인수함에 따라 10억 달러 규모의 시너지 효과가 기대된다."
   },
   {
-    "company": "Intel",
-    "title": "Intel Signs Its “First Outside Customer” on 18A. Its CEO Sees Parity With TSMC by Late 2027 or 2028 - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU5MbEk3ZTN4VndPT2RBQkY3b2o4b2RrcjRoVEJpU20xck9RU3R6TW00RjRxbEtfUXdrTnpmd1hTek1UN1Z5dWpOZU8xekxrWFV3bUpoMThCMEw3WXJVanlNTG9aTkpoWFFsWlB0a0pINmVfdkxwSTg1MUYwMUxOUV9uVjJnajFBUFVWOA?oc=5",
-    "published": "2026-11-20 23:59",
-    "timestamp": 1795186745,
-    "summary": "Intel이 18A 공정의 첫 번째 외부 고객을 확보했다. CEO는 2027년 말이나 2028년까지 TSMC와 대등한 수준에 도달할 것으로 보고 있다."
-  },
-  {
     "company": "에이직랜드",
     "title": "에이직랜드, 고성능 메모리 컨트롤러 신규 양산 수주 … 1047만 달러 규모 - 데이터넷",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5TmxXS2JOTmlrRnBFTUxULWNqd282MEh5SXdJQkl3MmNiS2U5cUJtUUJ4TG5XSk1tNDk5OEFlR3pPUThiLVJCQWY1eW5NNkx2b3ZsZGU2X1RIMHktcjROYVdTT0tzcGtKRkhyeA?oc=5",
@@ -2710,14 +2726,6 @@
     "published": "2026-11-19 21:47",
     "timestamp": 1795092475,
     "summary": "애플이 51조 원 규모의 광반도체 시장에 참전하며 삼성전자와 경쟁을 예고했다."
-  },
-  {
-    "company": "TSMC",
-    "title": "FT \"TSMC·삼성전자, 일부 중국 고객사에 반도체 출하 중단…美 수출 규제 여파\" - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LbUFWYW9VMEF1Vlgwd1R1NGpEUXAwWlhnZlByaGgyUmhLclhxbGxwaEFfNGd1LXU2ZE9MbGlZcFlHUTAzTEpqMHJPUEZEZFNSWndXenlGS01jLXRw?oc=5",
-    "published": "2026-11-19 20:03",
-    "timestamp": 1795086180,
-    "summary": "미국의 수출 규제 여파로 TSMC와 삼성전자가 일부 중국 고객사에 대한 반도체 출하를 중단했다."
   },
   {
     "company": "Microchip",
@@ -5160,14 +5168,6 @@
     "summary": "모빌린트가 피지컬 AI의 핵심인 지연 시간 단축을 위해 원칩 AI SoC를 해결책으로 제시했다."
   },
   {
-    "company": "Google",
-    "title": "구글 새 AI칩으로 '탈 엔비디아' 가속, 삼성전자·SK하이닉스 HBM 최대 공급처 바뀌나 - 비즈니스포스트",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HMERBS05tYlBaZ094MDVhb2dhNXVTaExMNXFnOUUtSEFGakZLUnNtSC1Gbjl0aGVjeWtsczJVUmxFT2FvaG5zMHJLNVZEbUtIa2s2aUJHb3A4cUgzNmVpM011Mzh0ZEhNLWV4UERBR0FhRXc?oc=5",
-    "published": "2026-11-10 15:58",
-    "timestamp": 1794293885,
-    "summary": "구글이 새로운 AI 칩을 도입하며 탈 엔비디아 행보를 가속화하고 있다. 이에 따라 삼성전자와 SK하이닉스의 HBM 공급처 변화 여부가 주목된다."
-  },
-  {
     "company": "Infineon",
     "title": "인피니언, RISC-V 차량용 MCU '오릭스 RC1' 공개 - 디일렉",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Jb0R5aEYyR2hVakNxNDNwaG5fdkc4UllXdm5veHJ6VVhRUE13YVB2bHYyeE9kYXdJaEZvUHdueDMwZW9JU1RjeDZGYm5UTnBuUThMT2dyMURSa0N2Y3VaTm5GcUJaZw?oc=5",
@@ -7190,69 +7190,5 @@
     "published": "2026-10-30 07:37",
     "timestamp": 1793313468,
     "summary": "라온텍이 AI 데이터센터 핵심 부품인 광통신 WSS 백플레인 공급을 확대한다. 데이터센터 내 사용 개수 급증에 따른 구조적 수혜가 주목받고 있다."
-  },
-  {
-    "company": "Marvell",
-    "title": "마벨, '엔비디아 픽' 루멘텀 인수 막바지..AI 인프라 메가딜 나올까 - SBS Biz",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10bWZTOW9uMDJjY0dkTndxSXBYZ2tfbkNhTlBpRGs5VUNsV1lBT20yV3JTOEVZZ1gtNW9TYjNDekFxMjVsblhSREFmUUJDSHowbUYw0gFYQVVfeXFMTUxVRS1oOFJMSVRERzhGWXk4TXVycmRzUXpBTld0R0FSbmxHMEZ0SmxOVUJIZzhOaDExMlUtLWQ5RnhJbjkwZ1pFN0pCTE1zYnZJOFpZSFdydw?oc=5",
-    "published": "2026-10-30 04:42",
-    "timestamp": 1793302920,
-    "summary": "마벨이 엔비디아가 선택한 루멘텀 인수를 막바지 단계에서 추진하며 AI 인프라 분야의 대규모 거래 가능성을 시사했습니다."
-  },
-  {
-    "company": "Meta",
-    "title": "Meta에서 AMD Helios 랙이 가동 중이며, 맞춤형 Instinct GPU와 1억 달러 규모의 투자 유치가 예정되어 있습니다. - StorageReview.com",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlQT0hObXp5YV93cWVWWG0wMTZDTXUwZlpRbzdjNEh4WTAxVTlrNk50REI1S1o0R0VUa2FjdTF2UGttcDhyanRHOVQ3TUl1LWRISlZUX1AtbjhxZ1JoQzQwbGFBUjl0OU5LdXR2M3UzMDZ5RVcyUWZvRldPU3pjRUktdTdhNnAydmxyalhZYVkzUk1JSDdhSFFqU1F0RnZ4YndOcEhXdl9YcnBG0gGyAUFVX3lxTE9TX3JGZ2JMM3M4ekNFbDEyUlJWdWVXaXdhVmFQdDJqLTh6YzY1U3lFTVhOY25aeFNwTjBsNEdhZTU4RWlnVzVxd1BhTlhpZEhXOEs0ZlRXOFBJYm80aVdoeVlXNkp6Z3hBU2g5SGxwbHlWeTVOUzJXaXdrOW83YUlCbGg0Y0xVNXpCRVVZLXRLNnhNWUlHaXViMXpEYml3ZjhIZGMyekdZckE2Qjl3NzAzTFE?oc=5",
-    "published": "2026-10-30 04:26",
-    "timestamp": 1793302003,
-    "summary": "Meta에서 AMD Helios 랙이 가동 중이며, 맞춤형 Instinct GPU와 1억 달러 규모의 투자 유치가 예정되어 있습니다."
-  },
-  {
-    "company": "Cerebras",
-    "title": "Cerebras Sinks 10% as Short Seller Culper Claims Its Wafers “Break Down After Just ~2 Years” - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWlZKbGhYcDVLZGhfWHJVakdxQ1hCN2dncFlOTXJZaWdOelZvQkE3STdkTkhJdHlsenRCVE04OEpnaUJOeEVuY29VOHFZRHlEbDJ2Q3JsSExadllKMlZrVzJtQlpvZG4xNjVzN2pZQmJPWEZRLUpKemlhSHhoZ2RhU0E2cWxpMzNxMWhjSmpGd2JwWjZON0N5dl9NMzNHSW5YRm5ZeHJmQmxhQlRjNTFsVV9GemRsNHhfcEE?oc=5",
-    "published": "2026-10-30 03:00",
-    "timestamp": 1793296806,
-    "summary": "공매도 업체 컬퍼가 Cerebras의 웨이퍼가 약 2년 만에 파손된다고 주장하며 주가가 10% 하락했다."
-  },
-  {
-    "company": "자람테크놀로지",
-    "title": "자람테크놀로지 하이패스 ASIC 29억원 공급계약 - 비건뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Vy02MXd6bUcwYjRtUlBkTmlqOF9sUUJ5dmp5b0xxMWNqUUhUYlVUeVhUS0RGUUROM0p1TGtYd3pLT1lUYU4zNWlIZ2JkN2tOZ0RpT1hJaUxaaXpVWVIwdEw4N3ZvQQ?oc=5",
-    "published": "2026-10-30 00:48",
-    "timestamp": 1793288914,
-    "summary": "자람테크놀로지가 하이패스 ASIC 제품에 대해 29억 원 규모의 공급 계약을 체결했다."
-  },
-  {
-    "company": "자람테크놀로지",
-    "title": "자람테크놀로지, 차량용 반도체 공급계약 체결…온디바이스 AI로 영역 확대 - 데일리포스트",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HbFhnNjQtUVVfaHVldFhySDhlX3EwXzd0VS1fSlVxbU1SWUlNVTQ4Q0NvRkY3RWpkODRucW9GcUlTbElmWms4b0ozNmVBcEI4ZDdHMk15allZNFd5UWRSY25KOFlNNlhRSWVCQzlxeXJDOFXSAXNBVV95cUxOR2xYZzY0LVFVX2h1ZXRYckg4ZV9xMF83dFUtX0pVcW1NUllJTVU0OENDb0ZGN0VqZDg0bnFvRnFJU2xJZlprOG9KMzZlQXBCOGQ3RzJNeWpZWTRXeVFkUmNuSjhZTTZYUUllQkM5cXlyQzhV?oc=5",
-    "published": "2026-10-29 21:10",
-    "timestamp": 1793275800,
-    "summary": "자람테크놀로지가 차량용 반도체 공급계약을 체결하며 온디바이스 AI 분야로 사업 영역을 확대한다."
-  },
-  {
-    "company": "Microchip",
-    "title": "Microchip, PolarFire 기기에 EtherCAT·TSN 지원 확대 - Investing.com 한국어",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FZjZ1LTNveHBmWWd1OGJwOHhKR20tdDFwNG40UUl3OW0wckxJYU1iaHh2S0M4TVFFc0lseTYwcVRCblg2R0pyOGNXa2JMakhLVW1Gd3lnNzJIdnN5M21ITVlhaUdkRmRJeEY2aUc0OWo?oc=5",
-    "published": "2026-10-29 20:21",
-    "timestamp": 1793272860,
-    "summary": "Microchip이 자사의 PolarFire 기기에서 EtherCAT 및 TSN 지원을 확대한다."
-  },
-  {
-    "company": "Renesas",
-    "title": "벡터-SCSK, 르네사스 RL78/F2x 기반 임베디드 소프트웨어 개발 단순화에 협력 - 디지털경제뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52THRBQzVLZkE0X2NZZkR6dzRYTVl1dXJfQ2RoZWxtdzVIemlZLTZRaWR0SVZDN1ZpS1IzWWFlX0gwOTRkNTVxdHhVeVVETktWQml6M19yZUNlc0VtV09UdTJhT2U0c0d3QlE?oc=5",
-    "published": "2026-10-29 20:13",
-    "timestamp": 1793272404,
-    "summary": "벡터와 SCSK가 르네사스의 RL78/F2x를 기반으로 임베디드 소프트웨어 개발을 단순화하기 위해 협력한다."
-  },
-  {
-    "company": "Marvell",
-    "title": "\"AI칩 다음은 레이저\"…마벨, 111조원에 루멘텀 인수 추진 - 한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DQ3I4UWdjV2s5aVVEQ3czeWtPUExfZ3RJaDZHMmhZRHdnX0g1c1Z3TnVSUzZJeGlfZXNtZGtRSUVPalpyUnB2Z2ptVVVSbHFjSm1wNWJVYkJwdw?oc=5",
-    "published": "2026-10-29 19:46",
-    "timestamp": 1793270796,
-    "summary": "마벨이 111조 원 규모로 루멘텀 인수를 추진한다. 이번 인수는 AI 칩 이후 차세대 기술로 주목받는 레이저 기술 확보를 위한 것이다."
   }
 ]
