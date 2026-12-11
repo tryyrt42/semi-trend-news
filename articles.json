@@ -1,5 +1,373 @@
 [
   {
+    "company": "NVIDIA",
+    "title": "미국 의회, 엔비디아 논란에 행정부 조사 확대 추진 - 블루밍비트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YUWkxdVVqUVNlNW5VODNVQ3J0Umx2QjM4QTlUTUhWQ016NFdUM3ltU1RBSlVQdjlSVXdodkJIX2NISnh4RndqYXBsbzlJWVl5?oc=5",
+    "published": "2026-12-12 01:00",
+    "timestamp": 1797004843,
+    "summary": "미국 의회가 엔비디아 관련 논란에 대해 행정부 차원의 조사를 확대할 것을 추진하고 있다."
+  },
+  {
+    "company": "AMD",
+    "title": "사비-AMD 뇌 인터페이스 모자, 뇌파 데이터로 로컬 AI 구동 - 뉴스 및 통계 - IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYzNTQTYwcmlKRDEwX0dRSjVyZFBueWFMVDc4NnhIS2dya2hwMWVQUERkcWtoS0p0emc5RXhZTW04MEdLTGdfYVdBVE5Xa05BX2hnQUxBMEswSkNBRE1ENTd6NFFpY0ZwNFhkaFV3bndFbk1MQXVCdkhIY2Q4LUJ0T2pGckhGNjlscG9LbXpYN2RvMUgwOUJsaUp1dDZsbUVxbVViRVJtb3FBQQ?oc=5",
+    "published": "2026-12-12 00:50",
+    "timestamp": 1797004234,
+    "summary": "사비와 AMD가 협력한 뇌 인터페이스 모자가 뇌파 데이터를 활용해 로컬 AI를 구동한다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "Nvidia Will Rent, Not Sell, Its Chips to Regional Clouds. That Could Make It “GE Capital 2,” Warns Ed Zitron - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdTlMalpVUGRpZGl4UTNwQmpfdGs2ZE1RWWVndWxsVTRsc1Q0cXZNU3Zsb1NuVmlvNllsVkl3ZS1jSEhsNzZLbmpzWUh6VDA5enhrRGRWMVA4ZDhPQXV6LWMzdEtzUmFVdlYza0xRSGs5ZlN6Ykd0NzByRUZLQXpFeVhaOV91eVA5Rjd1bTI5QmExY3EwTTJadVNoX0h1SWtIUmRJWDhjbi1nempGc0htRjFJZWdIZVVyNGhCOEZmbmNVT2REZVphWEktQQ?oc=5",
+    "published": "2026-12-12 00:33",
+    "timestamp": 1797003233,
+    "summary": "NVIDIA가 칩을 판매하는 대신 지역 클라우드 업체에 임대하는 방식을 추진한다. 이로 인해 금융 리스크가 발생할 수 있다는 우려가 제기되었다."
+  },
+  {
+    "company": "AMD",
+    "title": "AMD, 휴머노이드 로봇 시장 정조준…크리아 AI 개발 플랫폼 주문 개시 - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jZHQ2ODFIbnU2US1VTnBaT2RRcExUeExPdG5mdFB5cjd4TTVTTEtDbHhzWEFlZjg1NzNtZWx2bjhPT3F2dTRrVVN1QURtNXA3M1gwVVpPUlNMQ28zdzYyZUh4Q29uQQ?oc=5",
+    "published": "2026-12-12 00:33",
+    "timestamp": 1797003232,
+    "summary": "AMD가 휴머노이드 로봇 시장을 겨냥해 크리아 AI 개발 플랫폼의 주문을 개시했다."
+  },
+  {
+    "company": "Amazon",
+    "title": "Amazon Is “Landing 2 Million Nvidia Chips” Over Two Years, Says AWS’s CEO. Trainium Isn’t Replacing Nvidia Yet - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXROU0w0V1F5SmZURTJWZnhpTzJvOUNmTHl2VmkxUWt0T2JpSG5CcVk3SXlHNXRlb2lXQkVsMi1JenEwbWJUY0EyNHdhNUVzZ2pIbG5DNG5TeUJsdWpSdkVMa2lJSERfQVY4RnFidzZ0VUx6MTZ3Y3Q2TGhadjhRUTRoX1NYSE8tYlhCQVBOQUUxbzhWdGVSSS1UbkJCVEQtQlp6RzJ3eEcwbW5TaXdNRDJ4WmYwVkY0Vm9zNVkwMHl2R2hqaWZmb0RVWXJ0Zw?oc=5",
+    "published": "2026-12-11 23:35",
+    "timestamp": 1796999721,
+    "summary": "아마존이 향후 2년간 200만 개의 NVIDIA 칩을 도입할 예정이다. AWS는 트레니엄이 아직 NVIDIA 칩을 대체하지 못한다고 밝혔다."
+  },
+  {
+    "company": "Tesla",
+    "title": "테슬라·TSMC 인재 영입전…삼성 테일러팹 가동 비상 - 재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rcVo4U3Z6bU5OZTNRY1VTQy1vSXhnS0V6TldzLTVHM2UwT0lUcG5XUENrUDA0N21rYnVZNzBYWEVtbzlFVVhaa3hQWQ?oc=5",
+    "published": "2026-12-11 21:51",
+    "timestamp": 1796993515,
+    "summary": "테슬라와 TSMC의 인재 영입 경쟁으로 인해 삼성전자 테일러 파운드리 공장 가동에 차질이 발생하고 있다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "Nvidia, 칩 밀반출 대응 위해 공급 시스템 소유권 유지 추진 - remio",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzhLcE5TV1pKR1k5eHUyakotV3l1NmRiOXptMkxTanNxZTRsT05SalgweDJIMkpibHVLTlJIYWp3RG5YQjJMbmpMdGV2eUJyb0pyalBVS0k4akstWFVCR3Vtd2VmWlRkTWN2ckJ1eE9hemVnTGtNRGxPbGJ2TXVkWG51UTRBSWlYWU1Lcm5R?oc=5",
+    "published": "2026-12-11 21:27",
+    "timestamp": 1796992033,
+    "summary": "NVIDIA가 칩 밀반출에 대응하기 위해 공급 시스템에 대한 소유권을 유지하는 방안을 추진한다."
+  },
+  {
+    "company": "TSMC",
+    "title": "네이버, 'TSMC 본산' 대만 신주시 스마트시티 테스트베드로 쓴다 - 한국신용신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51M0JQVm42WF9sR3VySW5Xc3FXUGFSV3VlNmp6M2JXc2NNb2I4TjZxbEpuTlM3MVlNdnBIMHVHd2cxOXd3R1BZQVZxcHBxMzJpamEyb1YyX1BjV1BHdjByS2l1NmZBdk9EZTZn?oc=5",
+    "published": "2026-12-11 21:14",
+    "timestamp": 1796991240,
+    "summary": "네이버가 TSMC의 본산인 대만 신주시를 스마트시티 테스트베드로 활용한다."
+  },
+  {
+    "company": "AMD",
+    "title": "AMD RDNA 5 GDDR7을 선호하여 인피니티 캐시 기술을 포기할 것입니다. - GameGPU",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNlJudFJKa2gzOU9Na2c3dmZPNFBjZGp4T2RPcmNCRW1UVXZONU1wOU9DUENlSm1xRmlERWtmTnpLVF9sVUJTRFBPZkRKRjNONnNKN2JmZE4yWXdQNGd5Vlo4Qm82amlwTFNsZG5sUW1DWkQ5XzdPOEVtUmY3TENEVkU3MTJpT1p3c2dkRlRBanNmY25vNkp3Y3VrSDVOMWpK?oc=5",
+    "published": "2026-12-11 20:31",
+    "timestamp": 1796988661,
+    "summary": "AMD가 RDNA 5 아키텍처에서 인피니티 캐시 기술을 포기하고 GDDR7 메모리를 채택할 예정이다."
+  },
+  {
+    "company": "NXP",
+    "title": "NXP Semiconductors, 싱가포르 합작법인 관련 보증계약 체결 - Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMEJqbnZoT19jM28zZDRDcnZvdkduVGtVcU9qQ1V4T2NYRFI2UDVRQjR6aTl4d09zaWRGa1A2NG9PNFpmSThzeXNIeWlocUxsc0ZIRWZmRXRUcmRaSUVweXByczJucmlNS1JvUnd2aw?oc=5",
+    "published": "2026-12-11 20:18",
+    "timestamp": 1796987880,
+    "summary": "NXP Semiconductors가 싱가포르 합작법인과 관련하여 보증계약을 체결했다."
+  },
+  {
+    "company": "가온칩스",
+    "title": "KAI, 수퍼게이트·가온칩스와 방산 AI 반도체 개발 MOU 체결 - 데일리뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSkVXNXp3NmFhN0d0Mmwya3hkQlRKaGRHd0pDOUFfNFZ2Vl9hNFIwXzJqcTMxN3RPTkw0MlhHZUJCSlA4OFp6bE5kd1lCbGkzbzdhSHZ5Z0JkR0gxWEVQel9jbG1Kb2x2SU9YWVc1RE1kQUhuakZrVlhsenZOUXZ3UDFCN2hTTzhpNUR6bkxkM1I0M29nUDdHYWFXTUhrLV96RURxU1ljbjk0Tmh6U2RXQWM2TVhheWpEWDZOdFplOGRpVTBnekNPZHlaRjdGV3RvLURheno0SHZrNl9HSXEycGNuNnZCR09vSUg0S3Fsb1oyZW4zQzJsNHZvWXlwUlFSeldISDdqcVNSQVJlSkJwYm04Z2ZUZ3BrRkNYM3Zrd1c5SUtyQWMwckRKOEdMa1Uxdmw5YWticlZCU3FOaFQxUA?oc=5",
+    "published": "2026-12-11 19:21",
+    "timestamp": 1796984467,
+    "summary": "KAI가 수퍼게이트 및 가온칩스와 방산 AI 반도체 개발을 위한 업무협약(MOU)을 체결했다."
+  },
+  {
+    "company": "Broadcom",
+    "title": "브로드컴·삼성 2천억 달러 동맹, 평택 날개 - OBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBramlmUzVFeXRYZGl6Z1ZwS0J3bjhNdW5xZHhtWjF2TElaSkluMGlTYmJZZGROVVVsQlFOeENGS1RoRTJQQktZTUVjS2VSWHFrekJxeHNJSlNrWWJycEpRb0Rwekl5YTIxc0E?oc=5",
+    "published": "2026-12-11 18:49",
+    "timestamp": 1796982596,
+    "summary": "브로드컴과 삼성전자가 2천억 달러 규모의 동맹을 맺었다. 이 협력으로 평택 반도체 생산 기지가 수혜를 입을 것으로 보인다."
+  },
+  {
+    "company": "Synopsys",
+    "title": "시놉시스, 소자부터 패키지까지 반도체 가상 검증 - 토큰포스트",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVci1LOGNTQzQ3aFlvbnV6MVJuVzhlb2pYWC1XbzM5Y05xMkR1VGRieUlZY05vOURsbTNRVjY2dUZPS0lZSTVmZDhqNVdRcDlWaUh4czMtY1DSAVhBVV95cUxQVXItSzhjU0M0N2hZb251ejFSblc4ZW9qWFgtV28zOWNOcTJEdVRkYnlJWWNObzlEbG0zUVY2NnVGT0tJWUk1ZmQ4ajVXUXA5VmlIeHMzLWNQ?oc=5",
+    "published": "2026-12-11 18:16",
+    "timestamp": 1796980571,
+    "summary": "시놉시스가 소자부터 패키지까지 아우르는 반도체 가상 검증 솔루션을 선보였다."
+  },
+  {
+    "company": "딥엑스",
+    "title": "딥엑스, CES 2027에서 국내 독자 원천기술로 개발한 AI 반도체의 글로벌 상용화 성과 알린다 - 디지털경제뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zcGQwQ0d1SmhyV1VmMXg1NEJzbXlVMEdKX0JFQk1aWndWQU5wanUzNFgtXzZMV2IxLXRabk5MNzB4Tlh5SzlxdHdSOFR5aWowUy1aZjBwZW93Q1pFSUo0djNfaWpfNmg3dkE?oc=5",
+    "published": "2026-12-11 17:10",
+    "timestamp": 1796976622,
+    "summary": "딥엑스가 CES 2027에서 독자 원천기술로 개발한 AI 반도체의 글로벌 상용화 성과를 알릴 예정이다."
+  },
+  {
+    "company": "픽셀플러스",
+    "title": "[마켓 24시] 픽셀플러스, LG전자 로봇 '클로이드'에 센서 공급 外 - DealSite경제TV",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00NGx3UTI0aVF2OGR2TGljSlZPRXpHOVhGeDl2dld4Q1ZlU1VJT1ZVUnhLRlVEZkREY2tXSVlYOHZDbEVPdTNSS254amxrdW83V045ZDdR?oc=5",
+    "published": "2026-12-11 17:03",
+    "timestamp": 1796976186,
+    "summary": "픽셀플러스가 LG전자의 로봇 '클로이드'에 센서를 공급한다. 해당 계약을 통해 로봇 비전 사업을 확대한다."
+  },
+  {
+    "company": "알파칩스",
+    "title": "알파칩스, 수성자산운용 전환사채 인수로 11.19% 보유…신규 보고 - 파이낸스투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DLW1DNk8wb0ZxYXBDXzhMRjJxNThZb1JONXNsTmhDaHNGNWhaelBGc21NOTBUbVJMWlZHbmp6dmo1TEd2X0RRdEYzM3NvYkpYZ3dfRWVIMzRQbWU4Z1A5S1EzSzM4MVFYOEdoYw?oc=5",
+    "published": "2026-12-11 16:56",
+    "timestamp": 1796975800,
+    "summary": "수성자산운용이 알파칩스의 전환사채를 인수하여 지분 11.19%를 보유하게 되었다. 이에 따라 신규 보고가 이루어졌다."
+  },
+  {
+    "company": "Intel",
+    "title": "인텔, AI 서버용 CPU 주문 쇄도에도 공급난…2027년 하반기 생산 확대 - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zSFA5cTNnZTRKcDIycEx4QUpVYm9rVWV6YlZXaGVKODQtYnUtVWo2Y01JSFcyeW5GeDE1bDhScEdTWVVqTGswb2N3MUE0VENpVHcxODZXbXU5a3lqXzFYM3lCUlpNZw?oc=5",
+    "published": "2026-12-11 16:29",
+    "timestamp": 1796974167,
+    "summary": "인텔의 AI 서버용 CPU 주문이 쇄도하고 있으나 공급난을 겪고 있다. 2027년 하반기에 생산을 확대할 예정이다."
+  },
+  {
+    "company": "Amazon",
+    "title": "아마존, 2027년부터 알렉사 탑재 모바일 AI 기기 여러 종 출시 - AI 매터스",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwakczX2RxY1ZHMm1meVBaMjBfQkkxbDFwdlVSRUNfalc2dDY5SFpmWGJJWEVLZ2dEbmNaa1RyVndaaGV6V0VGdmhqVmY4dWFkdmZmbw?oc=5",
+    "published": "2026-12-11 16:09",
+    "timestamp": 1796972971,
+    "summary": "아마존이 2027년부터 알렉사가 탑재된 모바일 AI 기기를 여러 종 출시할 예정이다."
+  },
+  {
+    "company": "OpenAI",
+    "title": "오픈AI 쇼크 어쨌기에…반도체 시장 벌벌 떨까? - 주간현대",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBUM1dmR01RaFVZalpSQXYzT3EtU2pGb1ZRaTBDQUozblNZSTFja01lSHU5ZmVMem1RaTM4Q1ZDVmVfeXM?oc=5",
+    "published": "2026-12-11 16:01",
+    "timestamp": 1796972460,
+    "summary": "오픈AI 관련 이슈가 반도체 시장에 미치는 영향에 대해 다루고 있다."
+  },
+  {
+    "company": "TSMC",
+    "title": "TSMC 창업자 모리스 창 \"AI 거품 아니다…美 반도체 제조비용 대만 2배\" - 더구루",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGaUR2LXJTUFRmX2lleGdnUjhWYVpsNEMzQVRQaUxMQktxc083NWNySTR5TF9tcEd6MzIweHduRzZLSk0tMWZ2S2YzbjlRS3NjRUw1dlRiMGRRMV93MjhJWTcxTQ?oc=5",
+    "published": "2026-12-11 15:33",
+    "timestamp": 1796970785,
+    "summary": "TSMC 창업자 모리스 창이 AI 산업이 거품이 아니라고 평가했다. 또한 미국 내 반도체 제조 비용이 대만보다 2배 높다고 언급했다."
+  },
+  {
+    "company": "알파칩스",
+    "title": "알파칩스, 180억원 CB 납입 완료…ASIC 설계 역량 강화 - 뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82ejBlZmF5dTFtZnF4SE5NcDFoQ284NS15ZHpKQjV4YVFHZU1GZWFmODk2M25NX2xaRjJOZHlRTzhqbmpWUGxvS2tHMGdrMXlTc2I1X0lJVVR2TkRm?oc=5",
+    "published": "2026-12-11 15:33",
+    "timestamp": 1796970780,
+    "summary": "알파칩스가 180억 원 규모의 전환사채(CB) 납입을 완료했다. 이를 통해 ASIC 설계 역량을 강화할 계획이다."
+  },
+  {
+    "company": "Samsung Foundry",
+    "title": "TSMC 잡으려다 中에 잡힐 판…위기의 삼성 파운드리 - 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFlDWGhrb1gyMlNSXzRiUUNKRjl5dmwyRzU5bVR6STc1VkxtMWhGVHl4ZWhablVpaTdFaXZiVllad3czbVdZM0Nid00zZHVKYnBISTg1N0x1eWNCMFMzTUFzZmRhbUlYWm9XU19nQXlIVmFRMUs5cUZmb1JLbUZZbmx1cw?oc=5",
+    "published": "2026-12-11 15:13",
+    "timestamp": 1796969596,
+    "summary": "삼성 파운드리가 TSMC와의 경쟁 과정에서 중국 기업들의 추격으로 인해 위기 상황에 직면했다."
+  },
+  {
+    "company": "에이직랜드",
+    "title": "이종민 에이직랜드 대표 \"내년 매출 50% 성장 목표\"…SSD 칩 양산 승부 [인터뷰] - 아이뉴스24",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CVl9ySW9NRkVoeVVacnE1Z3VLd1JyMFMySW9vR3ZPQVduUzFIaV9abHppaHRWNlpyVHNUajh0dlhJT3RfTGtJMUxTSQ?oc=5",
+    "published": "2026-12-11 15:10",
+    "timestamp": 1796969400,
+    "summary": "이종민 에이직랜드 대표가 내년 매출 50% 성장을 목표로 제시했다. SSD 칩 양산을 통해 사업 확장에 나설 계획이다."
+  },
+  {
+    "company": "Intel",
+    "title": "쓰던 CPU 반납하면 현금 보상… 씨넥스존, 인텔 CPU 트레이드인 캠페인 시작 - 뉴스탭",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKalo3NTF4Uk1kY0xXMnVaTng5OUFGMFdUWko0YnBCT1JLNUlJTi12c200OFczYzIwTDZWZ1dJZ1pwZjRkRGVVdE1MbjVCcElJdnRhcEc4VFg1MjYyZWR3ZHg4LXFHSExyS25JSg?oc=5",
+    "published": "2026-12-11 15:08",
+    "timestamp": 1796969317,
+    "summary": "씨넥스존이 기존 CPU를 반납하면 현금 보상을 제공하는 인텔 CPU 트레이드인 캠페인을 시작했다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연 - AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jc05Sd1pQekVYZS1xM09tRnBTQU13TzZRaUZ2eEpKZkdBUTktLWFsZ3AtODZwcjNKQ3EyY1BxWEJVRmRoZjdtVTROQnZINWNtX0ZEOTByMGhvenRKblBjQ0xTZXFuXzBnT3c?oc=5",
+    "published": "2026-12-11 15:05",
+    "timestamp": 1796969124,
+    "summary": "엔스케일이 앤트로픽 데이터센터 건설을 잠정 중단했다. 이는 엔비디아의 신용보증 지연에 따른 결과이다."
+  },
+  {
+    "company": "Qualcomm",
+    "title": "의사 출신 창업가의 AI 통역 ‘말로하’, 퀄컴이 점찍었다 - 경남포스트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zRmVOcnpjTnpreDZQWGdTeTBRS20xeEJBT09BQjM1Wk9MZlhSM0d6VThlVDNFNU1tbGUzZm9HaTJ2QU05UDdmUmZ4aFlTazNp?oc=5",
+    "published": "2026-12-11 14:56",
+    "timestamp": 1796968560,
+    "summary": "의사 출신 창업가가 설립한 AI 통역 서비스 기업 '말로하'가 퀄컴의 선택을 받았다."
+  },
+  {
+    "company": "Synopsys",
+    "title": "시높시스, 삼성SDI와 시뮬레이션 기반 배터리 제조 고도화 맞손 - 헬로티",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZGJrQ2hFOE5NemV4TGJSLUhucy1iTGFBdjQ1UHZlQzdaVDVLYU1RRXdHa0g2N1laTThvU0JUVDJLS0oxcllNQWpsX0R4b3pBdVMyX1M2YWhZT3hubTVJ?oc=5",
+    "published": "2026-12-11 14:04",
+    "timestamp": 1796965486,
+    "summary": "시높시스가 삼성SDI와 협력하여 시뮬레이션 기반의 배터리 제조 공정 고도화에 나선다."
+  },
+  {
+    "company": "딥엑스",
+    "title": "딥엑스, IP-R&D 우수기관 최우수상 수상 - 디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Zb1Zmb0k5Q1dRMTJZbkpYUUlsVkRTR1VzQ08ySXpiMHFsa1NpV0pxcnRoVFJsdm1Tc1pqQlBvR2pyMTRBMUhjLVRSTl9sbnVIVTFRcVMtWFg4RzR2cmRrNHhSLWgydw?oc=5",
+    "published": "2026-12-11 14:00",
+    "timestamp": 1796965200,
+    "summary": "딥엑스가 IP-R&D 우수기관 최우수상을 수상했다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "엔비디아·앤트로픽 얽힌 엔스케일 ‘60조 데이터센터’ 중단…시장도 ‘출렁’ - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kUlpRZ2ZuN0hFQ3R0SXVEY085SUhzUGY4ZW1PeHRUZUxkbFdndlMwTWlzakV6NU9ZTVlic3VvZ1MyMnFWSXZOTHpKYjdTQzE1UkZ5ZktxVldvNlJmalVHVEtwejJIQQ?oc=5",
+    "published": "2026-12-11 13:46",
+    "timestamp": 1796964360,
+    "summary": "엔비디아와 앤트로픽이 얽힌 엔스케일의 60조 원 규모 데이터센터 건설이 중단되었다."
+  },
+  {
+    "company": "Google",
+    "title": "삼성전자에 찾아온 뜻밖의 기회…TSMC 공급난에 아마존·구글 수주 가능성 부상 - 데일리25",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12VUF1a3VVMEhvUVNxVzdqa2swa2hTS1Y3WjZDSW9qRzAwamMtdnIyeWlBV2dkTEFBMGV4b0pET0Z6QkFrS2RBeWpsTVV0V2toeTh4eEFSLVhPeHNLSW5Sc0swZ1BlU0JwUVFFR1h3?oc=5",
+    "published": "2026-12-11 13:39",
+    "timestamp": 1796963940,
+    "summary": "TSMC의 공급난으로 인해 삼성전자가 아마존과 구글의 반도체 수주를 확보할 가능성이 제기되었다."
+  },
+  {
+    "company": "AMD",
+    "title": "와이제이링크, 테슬라·스페이스X 이어 구글·AMD까지…데이터센터 장비 수주 12배 급증·글로벌 생산능력 확대 - 파이낸셜포스트",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsbU13NWh4Ni1keFEwWDB0eDZEU2d0cS1ILXBXanZiQTJKZEYwUDN5UEFhQW5jbjI5UGhVVWFueDFDUHZVQkctZVd5X2p0YS0yVEJjcl9Ndi0zUXJfUXpsd2hlWUFJOWJqbjJxbEZjN29nVm4t?oc=5",
+    "published": "2026-12-11 13:31",
+    "timestamp": 1796963511,
+    "summary": "와이제이링크가 AMD를 포함한 글로벌 기업들로부터 데이터센터 장비를 수주하며 생산능력을 확대하고 있다."
+  },
+  {
+    "company": "Broadcom",
+    "title": "브로드컴 AI 칩 매출 245% 급증: 맞춤형 칩, AI 컴퓨팅의 두 번째 경로로 부상 - www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWEtDdHZxYVRINVY0alNqcU9oOHB3dkt1SUtMSlZINnBiQ1cza2lJR181aEFrZngyLUxwU0tUOGNuSzV4V1kzMFJJc1QxODE4dVZ1cTlpdG9XektieVFfTGFFOFNoTTBRNVhUVk9wMnVTM0xELTZsODRPSVFqY0Nrd2xsSTg?oc=5",
+    "published": "2026-12-11 13:24",
+    "timestamp": 1796963048,
+    "summary": "브로드컴의 AI 칩 매출이 245% 급증했다. 맞춤형 칩이 AI 컴퓨팅의 새로운 경로로 부상하고 있다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "라프디, 엔비디아 인셉션 선정…인플루언서 매칭 AI 고도화 - 머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NemV0QUFiZHJCamFWWEktRnJvb25fV1I4aGZOMzJrV1pwbEpNVTRmcmFlY2dHTGlCLTBGanUxcXkxT3VjdEtFbTVNMnJ6b3BpOUFhWFZXTEZXTGNBdGFnM0Fud2VEVEw2dlHSAW9BVV95cUxQNko4cTBCUHhKYXM1T3p3aDgxcmRmYnNZanBaUFRRbUhaQXZoejJpeGUxa3ZQT19PWFRLdGZxX0xyd3djNXkwQ0pjWFl4TlVfU2M4cjRSeVZVeUd5RXMteU5jTE1PbTBwb0puV3BBQnc?oc=5",
+    "published": "2026-12-11 13:18",
+    "timestamp": 1796962699,
+    "summary": "라프디가 엔비디아 인셉션 프로그램에 선정되어 인플루언서 매칭 AI 기술을 고도화한다."
+  },
+  {
+    "company": "파두",
+    "title": "거래소, 파두 상장 전 '두 달 매출 1600만원' 자료 받았었다 - 디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45X2tqclBqVWRIa1poWjZfOEpRbVkxMjZpUHJpTjkzcmQxeWRFc2JwMGg3cDBfTXJEZldKeTFMOGp3Zm1iYVVDc19NcFAtQU9jQndlYzZTelBRRXdmWjFwWFpmTDNGdw?oc=5",
+    "published": "2026-12-11 13:11",
+    "timestamp": 1796962297,
+    "summary": "한국거래소가 파두의 상장 전 심사 과정에서 두 달 매출이 1600만 원이라는 자료를 이미 제출받았던 것으로 확인되었다."
+  },
+  {
+    "company": "알에프에이치아이씨",
+    "title": "통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順 - 에너지신문",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scGtSS2swRGZZN25xWXo5eDRjNm1MWDRqMlM1ODZKR0ZVYlJPbThfT00tVkV1RUhLU3Izc0VQRGZOWFJ4V2I3VExzeE1MRVFkMjlxSjU4YWlhSUxOLWRxWDVnWE5HZDZYZG53WFo4d1JpZw?oc=5",
+    "published": "2026-12-11 12:43",
+    "timestamp": 1796960596,
+    "summary": "2026년 12월 통신장비 상장기업 브랜드평판에서 RFHIC가 케이엠더블유, 쏠리드와 함께 상위권에 선정되었다."
+  },
+  {
+    "company": "STMicroelectronics",
+    "title": "中 산안광전, “ST마이크로 합작 8인치 SiC, 다수 제품 고객 검증 통과”…연 48만 장 목표 - KIPOST",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tNGpFNmZuTEd6SjJDUFVPdjRMdTVGbVZiY3NmZ1J4aERWdUI4aVo1Q1Z2SmpzWUNWOWJLOVBYeURXVDRXWDdRdFEyRnNMUG5kRGhDWE1VVXltTFFkS2pSLWdvZVBtQTVF?oc=5",
+    "published": "2026-12-11 11:45",
+    "timestamp": 1796957100,
+    "summary": "중국 산안광전과 ST마이크로가 합작한 8인치 SiC 웨이퍼 생산 시설이 다수 제품의 고객 검증을 통과했다. 해당 합작사는 연간 48만 장 생산을 목표로 한다."
+  },
+  {
+    "company": "TSMC",
+    "title": "“고객 잃으면 80% 마진이 무슨 소용?”…TSMC가 한국 반도체에 던진 숙제 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMNG5DQkNTQU5weVZHSE9VOFY0eUtvd0g1T0ZuaHN5aHVMSzJyWXRmU1ZUVjJ1LWRQakNNWmJBX0o0SFhIeEFfeVVHeF80QnhadWcxUkNB?oc=5",
+    "published": "2026-12-11 11:28",
+    "timestamp": 1796956089,
+    "summary": "TSMC가 고객 유지와 높은 마진 사이의 균형에 대해 한국 반도체 산업에 숙제를 던졌다."
+  },
+  {
+    "company": "Amazon",
+    "title": "[반도체포커스] 삼성전기, 엔비디아 이어 아마존·테슬라까지…글로벌 AI칩 기판 공급망 확대 - 이코노미트리뷴",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1WXBzeFFXT3VDcmpxTFp4UmpuMlJzQ1FiNlR2ZzU5WnhZV2FnTko4VmxiUTBJVVkzNkNyRmZPYm1kYmJsZzlSUDE4d19Lc1BZSHJqOC1WOXRqQ1ZJVVVmLXJiQ2RnSUp0Q0twU2dkMEhwdzRxVk5J?oc=5",
+    "published": "2026-12-11 11:19",
+    "timestamp": 1796955568,
+    "summary": "삼성전기가 엔비디아에 이어 아마존과 테슬라를 대상으로 글로벌 AI 칩 기판 공급망을 확대한다."
+  },
+  {
+    "company": "TSMC",
+    "title": "TSMC 회장 출신 기용한 마이크론…글로벌 기업은 철저한 '실리' 택했다 - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqck9OT3NjN1BCcWRVR19tMDVHVGNEdjQ4MEd4YlZrSExHQ1JUNFVWVFNsT3pjaFRCT1hKMWphbXVtcEFzckZXc2ZfUTF1UDFDVWF4eWJJQWp1LUV6TllfbFlVQTYtZ08tMmYtQXZn?oc=5",
+    "published": "2026-12-11 10:53",
+    "timestamp": 1796954011,
+    "summary": "마이크론이 TSMC 회장 출신 인사를 영입했다. 글로벌 기업으로서 실리를 택한 행보로 평가된다."
+  },
+  {
+    "company": "파두",
+    "title": "'재판 중 창업' 파두 전 대표, 지분 매각 묻자 \"말할 수 없다\" - 디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cER2MVp0b2d3VVZXTHVGSFNKUHlDdXdRcjkybXl2TjdhWWZveWotWUFMT25mVUx2MHZEYVBFMFFHdWt4TU42Sk9yQnByZUQ3RDYycHktZnltN0Fpb0ZLMzAtek5lQQ?oc=5",
+    "published": "2026-12-11 10:48",
+    "timestamp": 1796953733,
+    "summary": "재판 중 창업한 파두의 전 대표가 지분 매각 여부에 대한 질문에 답변을 거부했다."
+  },
+  {
+    "company": "Apple",
+    "title": "애플, 내년 아이폰 프로 4종 출시 추진⋯평면·4면 곡면 디스플레이로 이원화 - 엠투데이",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zc0phYzFoYzl6MGRHVjFhSWQ2NWN5ZV8tVjAtU3JNaEpBR1pUUlJ0bFZaVUxXMDlsRlBfRzNlN0hkUUxRRFFGMnhsQmUyaTV6anc4T1BSb2piU1U0aTRRSUxQR1lLZVBNbWtGXzRXRQ?oc=5",
+    "published": "2026-12-11 10:37",
+    "timestamp": 1796953039,
+    "summary": "애플이 내년 아이폰 프로 4종을 출시할 예정이다. 디스플레이는 평면과 4면 곡면 방식으로 이원화하여 적용한다."
+  },
+  {
+    "company": "Groq",
+    "title": "그록 봇, 애플워치 앱 출시…손목 위로 들어왔다 - 디지털투데이",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VNElMaHp6TW93Y3REUjJicDM2RjVmdmhyUXNWYWF3amFhRmZkZ0dOZnBuYTBEbkZFdDFoRXUwSzM1SlhTRXJ6dUhtWDM5T1QydmhpXy1wUUVhak1fMXZINWlqZkRBN0ZHTW9jRmVaX2sxSmM?oc=5",
+    "published": "2026-12-11 10:27",
+    "timestamp": 1796952477,
+    "summary": "그록 봇이 애플워치용 앱으로 출시되어 손목 기기에서 사용할 수 있게 되었다."
+  },
+  {
+    "company": "Microsoft",
+    "title": "[초격차 기업가] ⑧ 사티아 나델라 소프트웨어 팔던 MS, 지능 생산을 시작하다 | - 여성경제신문",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kZFp0eC01Z0U2el9GUFNGek05NlNtekIxOE9mbnU0TUZZb1YxTzZKLS1YT01DTGJ1RDA1aThuaGFrMDU3RFRxblhsSlBnMzNTU0RhTmVuYjVSSHczX21ZdmRnZmtFVHVHM2V3cUxNcEFiaXRTSEFv?oc=5",
+    "published": "2026-12-11 10:26",
+    "timestamp": 1796952383,
+    "summary": "사티아 나델라 CEO 체제 하의 마이크로소프트가 기존 소프트웨어 사업을 넘어 지능 생산 분야로 사업 영역을 확장하고 있다."
+  },
+  {
+    "company": "Texas Instruments",
+    "title": "실스크, 텍사스인스트루먼트에 양자보안칩 원가 공급…로열티로 번다 - 데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VeTVPN0tPQjNPWXg4RVNtWU5yNmtDV0NQdUt4dUhzN3lvcEpnY0FlcDdTYXV1empqc0RucjY3OXlZZFJ4aVpoZGw1WVNSR2pnQ3pLMkRIRU5OYWJuYTlveVhZaU5RTm1ZNUxSdlJQZ2pXQ2c?oc=5",
+    "published": "2026-12-11 10:21",
+    "timestamp": 1796952075,
+    "summary": "실스크가 텍사스인스트루먼트에 양자보안칩을 원가로 공급하고 로열티를 받는 계약을 체결했다."
+  },
+  {
+    "company": "Intel",
+    "title": "인텔, 14A 결함 감소…잠재 고객 설계도구 평가 - 토큰포스트",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Mjg3djdLc1dMd2VxelZGYklOWXAtTFBJbDJON3Q0R2FzMExHZ29zZFcta3otQ3U1b1k0Y2xwTGFadnJ2dW5Ic09NeXUwSEdCYzZsZkFTaGLSAVhBVV95cUxOdTI4N3Y3S3NXTHdlcXpWRmJJTllwLUxQSWwyTjd0NEdhczBMR2dvc2RXLWt6LUN1NW9ZNGNscExhWnZydnVuSHNPTXl1MEhHQmM2bGZBU2hi?oc=5",
+    "published": "2026-12-11 10:16",
+    "timestamp": 1796951797,
+    "summary": "인텔의 14A 공정 결함이 감소했다. 현재 잠재 고객들이 설계도구를 평가 중이다."
+  },
+  {
+    "company": "Synopsys",
+    "title": "Synopsys Expands Semiconductor Design Exploration by Up to 100x…Unveils ‘Sentaurus II,’ Integrating AI and Multiphysics - 벤처스퀘어",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXa0thbU1USEZOaVNENUxLLXk2Si1BbGV3RkF3TzJXTVJKQ28yT08yUE9xVFZyclZPTnZtdGtHaWZnNUJLNDhTZzdES0E5azRrcnBV?oc=5",
+    "published": "2026-12-11 09:43",
+    "timestamp": 1796949804,
+    "summary": "시높시스가 AI와 멀티피직스를 통합한 차세대 TCAD 플랫폼 '센타우루스 II'를 발표했다. 이를 통해 반도체 설계 탐색 범위를 최대 100배까지 확장한다."
+  },
+  {
     "company": "Synopsys",
     "title": "시높시스, 반도체 개발 시간 단축하는 시뮬레이터 공개…삼성전자와 협업 - Chosunbiz",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkJ3d0xEbGhCbUNiX1laWWUtSUhad1lwTUEwUi1UelByQ0JkUkY2ek5jYVozbElDLXF3NEVvTHJObEdTQUU4ZDAwTllYYUZNWUlMcEd2LUFOcEF6TzlPazJsclIwWUZjMDVWTFJjZ3RfVmVnQXBrM0RhYTRSd01wd2p30gGWAUFVX3lxTE5zVHZmQzBUNkxZb25ZVGRGeWw5ZDltdkVaSWQyMm9INXczWWNVSnpWQ1V0UENxTzBjX3NOckhrY0JicDJsaDJXTVVHZnJGX3l0Uzlfb2Q3ZUNQVkxSRFBmYXQyY3lMYXJXSFYyTmdSYXh6ZzMtQ0hXN1ZNTXkzTXB3ajh1ZTdPRzdtcjRLZW5SV1hwQmNadw?oc=5",
@@ -254,6 +622,14 @@
     "published": "2026-12-10 23:36",
     "timestamp": 1796913403,
     "summary": "AI 붐의 수혜를 입은 대만 TSMC의 성장세가 지속되고 있다."
+  },
+  {
+    "company": "Broadcom",
+    "title": "브로드컴 AI 칩 매출 3배 넘게 급증… 삼성전자, 메모리·파운드리 ‘패키지 수주’ 노린다 - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGp1U1ZuMmxSdnFJdE5ZT01uYTg3YWJ6N2h3MV9SVlcwcGRtcnNHM1hYWV81SlRRanUtTllKVUU5ZnVVNElzY2lMNTA1ZVg0Q0NleGtDdzg3TGFkeWxqN1J6REYzSU85RGJZV0tZYk01aXlNYWJCZVBOQ1FWejF6QUJR0gGWAUFVX3lxTE1VTnJBX2NhUmRqMzFSMzN2NXF5OEdwWWUtNkJSRGtyWGlhMEhRNjRSMWh3ZTNyOXRzY0FhZTR3SGl0czBCX2U5ZTJpSjRxT2JJekl0MUg1cEhWVno1UU5FMGx2WVd4eEZQZWdrcmpDZmUtd1hCX3RITlJQUHpxNVMxN2RPVzR5S0huMjRxaldnRUZYYXQtUQ?oc=5",
+    "published": "2026-12-10 23:14",
+    "timestamp": 1796912040,
+    "summary": "브로드컴의 AI 칩 매출이 3배 이상 급증했다. 삼성전자는 이를 계기로 메모리와 파운드리 패키지 수주를 노리고 있다."
   },
   {
     "company": "NVIDIA",
@@ -520,6 +896,22 @@
     "summary": "삼성과 구글이 연합하여 증강현실(AR) 기기 시장에 진출한다. 이로 인해 증강현실 관련주가 상승세를 보이고 있다."
   },
   {
+    "company": "딥엑스",
+    "title": "딥엑스, CES 2027서 '작은 칩이 움직이는 세상'… 피지컬 AI 한눈에 - 테크수다",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wRkgtTHFmbkNBemE4MVVRWDlkZVpobk1yRnNBbmlrTm16ZFZfSGtPbGJXY3FXcjVQWllpQUc5YS14YlN6aUVQWXV5enZDYk8yanpTWFYzSzdXVWxsUUFHUUJ1RE9tMTEzc0HSAW9BVV95cUxQejBMODVNcnNfLUR4Y2JKbHVaS1hIYnJYN25keGVBSkNjZGdlck9EWVREam9RRDBZSEVhYTVkdnM0YUhWbnVIRUViRmtubFQxOUJIRkZiODZQOEE0QnNjTHNrN3JJc05ubjBIZzRLWE0?oc=5",
+    "published": "2026-12-10 15:00",
+    "timestamp": 1796882457,
+    "summary": "딥엑스가 CES 2027에서 피지컬 AI 기술을 선보일 예정이다."
+  },
+  {
+    "company": "Meta",
+    "title": "메타 AI 비서 '뮤즈' 써보니…시키지 않은 일까지 챙겨주네 - 유니콘팩토리",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAta2Q1T2Z4OXA0bE85UXZJVEFQYWFBQ013OVdBOWtRTVZSMmxBZjR1WHMzNDQ0Y3FLVDk2UlZUNTAxYUZ5RXh3NjNjdmlVSTRLU1J4emdfOUpOQlU4djEtTFcxWERtUDY0OVJPeA?oc=5",
+    "published": "2026-12-10 14:54",
+    "timestamp": 1796882074,
+    "summary": "메타의 AI 비서 '뮤즈'를 사용한 결과, 사용자가 지시하지 않은 업무까지 수행하는 기능을 확인했다."
+  },
+  {
     "company": "Intel",
     "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄 - Daum",
     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EaDRiRDRQQndXYTVuYWtQTU9vSld4SHJ0M2dTSXVDRGcxeGtzb3JuakJyU1g3eGVqUmpGZ3k5RnZFQk0wUlE?oc=5",
@@ -680,6 +1072,14 @@
     "summary": "브로드컴이 내년 AI 칩 매출 전망을 상향하며 엔비디아 시장을 잠식하고 있다고 주장했다."
   },
   {
+    "company": "에이직랜드",
+    "title": "에이직랜드, 디노티시아서 218억원 규모 주문형 반도체 설계·개발 수주 - FA저널",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FVzVqUDd1NXZsQ3FGeGl4bzFlLUpKWk9OTTItVzZoTVpOd2hrTkJKYzJCTFItU0xFbWVTU0dBTTRad2hRek5KQVhjdHpEUHhYTnJJZ0JWWmdYTDdTcExJQmJPNE9JdGhjMmFj?oc=5",
+    "published": "2026-12-10 10:40",
+    "timestamp": 1796866827,
+    "summary": "에이직랜드가 디노티시아로부터 218억 원 규모의 주문형 반도체 설계 및 개발 프로젝트를 수주했다."
+  },
+  {
     "company": "Apple",
     "title": "애플의 첫 폴더블폰 ‘굴욕’…삼성전자 갤럭시 Z 폴드8 ‘압승’ - 한스경제",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYcE1sU1BHZFpDUHc0djU1MWF0QWV1SDZLYTdGWnhFWkV0QnB1ZDdPVnJlU0tncmZvbjFvVjE4U0pmZWZvUGxrMFBZOThMRlF0T3FMOHk5UGRxRW40XzRmdmJ2b3JHQUNJQ0Rz0gFvQVVfeXFMT0F1bG1CTTFNVlJUNUx0aWtoS09faHJfS001dl83ZW80Z0xYcTdLc19mcmZSMTQzbm5YenIxUU9iYzZ2bGc0RnZwcThJdjQtRFFmRTlmVjY2NlRXODYwdGYwX3d6eW9YY1FjRWxRM2Mw?oc=5",
@@ -824,6 +1224,14 @@
     "summary": "칩스앤미디어가 AI 화질 개선 IP인 'PIE'의 출시 로드맵을 공개했다."
   },
   {
+    "company": "에이디테크놀로지",
+    "title": "[개장 전 주요 공시] 에이디테크놀로지, 네덜란드 기업과 274억 규모 반도체 개발 계약 - 데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51YmF2cV9kSFNnRVV3UFJTek1lcFk3YWFKa2x1NmpIdEh0SzdFckFuUUNrNE9xVE9oc2IyY3F1cFpQTUlaMWt4UEtCMXNuSWYyZkl6TDVSYzMzdDJfd05YZl8xaFpvc0dRM0dVMlZtODVOalE?oc=5",
+    "published": "2026-12-10 08:34",
+    "timestamp": 1796859265,
+    "summary": "에이디테크놀로지가 네덜란드 기업과 274억 원 규모의 반도체 개발 계약을 체결했다."
+  },
+  {
     "company": "NVIDIA",
     "title": "NVIDIA, CEO 급여 삭감하고 임원 4명에게 잔류 보상용 RSU 지급 - Unite.AI",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlg3V3ZPaDNDMXlvZGhNQlRxS3d3cmM1N3UyVFJTZzdkQnFhUm1Sb3lIME9nNHN6amJib1ZOb1hoZWNlZ1JSU1FrdzctanI5bzE3NExHVmEyWGJDNXBkVDh0NF9iaFBQSmNxR2sxaXBKbkZZaVg4a3FCVnZNZzdwRG9PNFM3aUR4VkJNRW42bEZaZW8?oc=5",
@@ -854,6 +1262,14 @@
     "published": "2026-12-10 07:15",
     "timestamp": 1796854500,
     "summary": "마이크로칩 테크놀로지가 데이터센터 사업 부문 분할을 추진한다."
+  },
+  {
+    "company": "Silicon Labs",
+    "title": "실리콘랩스, ‘파인드 에코시스템’ 솔루션 출시 - 미디어데일",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKejR3ajEyTjBHR1U0alhIaW9xV2szN0lEYzFWdEU0RHZWWEVTcTJjRkhKUTFjUHhhV0R6T0U2UnFYZUE1eE1UMGQzMjhLWDZ1eUpQajU4LUpYd05TclZ4S0ZXNENpc21rLVNuTA?oc=5",
+    "published": "2026-12-10 07:11",
+    "timestamp": 1796854291,
+    "summary": "실리콘랩스가 새로운 솔루션인 ‘파인드 에코시스템’을 출시했다."
   },
   {
     "company": "OpenAI",
@@ -1392,14 +1808,6 @@
     "summary": "오픈AI의 새로운 한국 대표로 정기현 전 LG전자 부사장이 선임되었다."
   },
   {
-    "company": "NVIDIA",
-    "title": "SKT·노키아·엔비디아, 디지털 트윈 기반 6G 기술 개발 협력 - 디일렉",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NN2FuREVHQk5FUVRGTExTVkhVUnIwMFp1cHRybEtUY2xfcVBFSWFyaGpEQjhfdk5iMEJQUFhfd3didnFSOXJpeEZDOE80T1hZU19ZczVtRElSYkhjcUZlNmROdXRSUQ?oc=5",
-    "published": "2026-12-09 09:28",
-    "timestamp": 1796776119,
-    "summary": "SKT, 노키아, 엔비디아가 디지털 트윈 기반 6G 기술 개발을 위해 협력한다."
-  },
-  {
     "company": "파두",
     "title": "파두, 500억 규모 SSD 컨트롤러 계약 공시유보기한 정정 - FA저널",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfTkhpU09tdTMtZG8xY1NvSWpmYndUempQZG85R2RoU0ZNTjVHUmIybkFNVHZNNVdGTWhZY2tVVklKUDNNRGV0ZDFpN3h0WmdaOGR3MTlweHR6UC1qdUp6eTZkT2c1Sm9CMHVB?oc=5",
@@ -1440,14 +1848,6 @@
     "summary": "NXP가 서버 관리칩 생산 파트너를 삼성전자에서 TSMC로 변경했다."
   },
   {
-    "company": "NVIDIA",
-    "title": "엔닷라이트, 엔비디아 심레디 센트럴 3D 에셋 등재 - 와우테일",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lQ1pJajRYajlJV3EwaEVHdl9GbVlfTE8zMDJfU3NFNVYwX3YxVXIxQlpPUTBrWEcwaTNncEp5TmxoeXFXcmdNYnBaVkFwSE0?oc=5",
-    "published": "2026-12-09 08:33",
-    "timestamp": 1796772802,
-    "summary": "엔닷라이트가 엔비디아 심레디 센트럴에 3D 에셋을 등재했다."
-  },
-  {
     "company": "Microsoft",
     "title": "[밤 사이 해외 뉴스 영상] “AI 통제 불능…1년 내 금융·식량 마비” MS의 작심 경고 - 한국경제",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53UnAzeWZTZWc2UmxmU1ZfM0dUbjBwVkEzeE5xUDNIYnhnZUE3NnZ0Sjdva1BTR2dfSVBDdXdjT3I3d0tkX3RXNUZqU2tCaXFNOWlkNEtIbk1oZw?oc=5",
@@ -1464,28 +1864,12 @@
     "summary": "TSMC가 엔비디아의 요청에 따라 D램 시장에 진출한다."
   },
   {
-    "company": "NVIDIA",
-    "title": "과기정통부·엔비디아, 6G 시대 AI 기지국 생태계 키운다 - 머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QaUhwTnNTUEhFanA0Sm5kUGdzNjFjNy0xN2VOMmNuejh1c2JTZmVBNXJ2eU1CQndZZ3NEV2kzUllRYURXOEFpdGhXbjZZbVp6RGVVbWYzc2s0a2JCU0s2QkZsWDBBeFHSAWxBVV95cUxOWUJQbGpENmN4NklNTjlPUTBXOGkyT3lRaGRIRURRNF81NTVWbkg2eS0ybVBJbkNXcUVObVRab1JGUGVHbmwtRFlMSnFzaEV4NUo2VkZSSzduZWJlYnR1NlBBVkdtOGNXQkhtMFQ?oc=5",
-    "published": "2026-12-09 08:00",
-    "timestamp": 1796770833,
-    "summary": "과기정통부와 엔비디아가 6G 시대 AI 기지국 생태계 조성을 위해 협력한다."
-  },
-  {
     "company": "Apple",
     "title": "독일 찾은 애플 터너스…유럽 반도체 설계 거점 찾았다 - 아이뉴스24",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ndTZpVjJqX1Y3UFhzNVpPYlFPeEpFY0xiYTRwOXlyYkxyVE9zUERmUTl1dHl5a1JaMVZmSDZXLWxGS2w3dUZqQWZGaw?oc=5",
     "published": "2026-12-09 07:07",
     "timestamp": 1796767624,
     "summary": "애플이 독일을 방문하여 유럽 내 반도체 설계 거점을 확보했다. 터너스 부사장이 관련 논의를 진행했다."
-  },
-  {
-    "company": "NVIDIA",
-    "title": "미국, 엔비디아 초지능(SI) 기술 중국 불법 반출 공모 혐의로 3명 기소 - VOA 한국어 홈페이지",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRHVGajZZbzctMlJvRmJ1bVpXODBjMzNzWHNBQ0YwQzR3T1lGUGc3bzh4TjNfSnFJQS1kU3I1cjVUZ1dlSzh2NVlRaWhYSzRfakJydWI5c1VJVjQzcjdTWFRnUU83TUNf0gFoQVVfeXFMT1VEdUZqNllvNy0yUm9GYnVtWlc4MGMzM3NYc0FDRjBDNHdPWUZQZzdvOHhOM19KcUlBLWRTcjVyNVRnV2VLOHY1WVFpaFhLNF9qQnJ1YjlzVUlWNDNyN1NYVGdRTzdNQ18?oc=5",
-    "published": "2026-12-09 06:30",
-    "timestamp": 1796765400,
-    "summary": "미국 정부가 엔비디아 초지능 기술을 중국으로 불법 반출한 혐의로 3명을 기소했다."
   },
   {
     "company": "Cadence",
@@ -1552,14 +1936,6 @@
     "summary": "마벨이 업계 최장 도달 거리를 지원하는 AEC 케이블을 출시했다. 이로 인해 경쟁사인 크레도 테크놀로지의 주가가 6% 하락했다."
   },
   {
-    "company": "NVIDIA",
-    "title": "NVIDIA, 전 세계 직원에게 Perplexity Computer 제공 - Unite.AI",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHJjMFlubXdWVjRzU1o4dEFWMDNpdDVOU25OOXF2U1JqS1djWlJ5Qkk4ZzZjMm9GWDJoQXFwMGtFdHFuRlFTUUstdllzU3FlUmNMYWRLbjFsOVJWTzdSX1V1QmFrN3pvaTdFYl84SHRhWWdnY3REOWZ4Ul83ckZVcHV2R0dJRTV4bEZVcA?oc=5",
-    "published": "2026-12-09 01:35",
-    "timestamp": 1796747702,
-    "summary": "NVIDIA가 전 세계 직원에게 Perplexity Computer를 제공한다."
-  },
-  {
     "company": "Tesla",
     "title": "Tesla’s Terafab Targets 71% of the Output of “Every Factory” TSMC Has Built. Here’s the Catch - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3lBSFNwQkc1MmpDc1dadjVOTDNuS1Y4RjdaZmVhYVNsUks0cG1hWnhaRi1DZlFCM1dQRVBhUGFwTmtLSWRVLVlUUk9zR2NKSnQ5enp6dnBnQ0QtR3dyc3kxT3lCc05WRnRoLTdNMGlYT1AtMGxpQ1lEeXJmaFVZaDh2UUM3S0dGb0dBc0xaSTVxSHF5cmFTQUlaYWotdVUzNHlXdTdqa21SMkFPcC05OVVpZERjWkU?oc=5",
@@ -1622,14 +1998,6 @@
     "published": "2026-12-08 22:13",
     "timestamp": 1796735580,
     "summary": "Cerence AI와 퀄컴이 협력하여 양산 차량에 엣지 AI 기술을 도입한다."
-  },
-  {
-    "company": "NVIDIA",
-    "title": "NVIDIA Nemotron 지름길: vLLM 지원 제공, 가중치 없음 - OrcaRouter",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0NjQ0lyaVk3cGtJNGJLNWRSV1NPV25xNElON1NvZkVtY21vX0ZENTBhbnk1QXZCaWRjY0pCZms3YlRxMUJneERucVhvSktrX180MF9WZEl3blNzZ0V5Rm1tazUzeXJ3Nmd2b2dqX3c5VnY3aWMwVWp3aTA1dF9QeQ?oc=5",
-    "published": "2026-12-08 22:02",
-    "timestamp": 1796734956,
-    "summary": "NVIDIA Nemotron이 vLLM 지원을 제공한다."
   },
   {
     "company": "TSMC",
@@ -1848,14 +2216,6 @@
     "summary": "테슬라가 자체 개발 중이던 반도체를 포기했다. 이 결정이 삼성전자에 기회로 작용하는 이유를 다루고 있다."
   },
   {
-    "company": "TSMC",
-    "title": "SK하이닉스·TSMC, '젠슨 황 리스크'에 공급망 다변화 주목 - 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HeGdqR3h2VTV3VzRnd2ZJRkZqMUM0dHY2UVcwUU9PRk5pLU1MdkhYdXhEVWxzZnVidUdrNWxVa2MzckRiWXJoSmlpRnFkbTI1clFKNU91VWRxUzZGWnEyUdIBeEFVX3lxTE5IOEFPSlNIY1p6TlFya0M3MTl3Wl9JdzV1RVNPd2RRSko1cFVrVFJ4TWZmNWYyalJ5NEh2VkRfVDV1VjdYaVJoeDdkUHd6YzRQeTdvWWpPLVJ4TExOZmhCN1I1X0FQQ1k1VGZMWmxTbVgzZ1hNQ3dKYQ?oc=5",
-    "published": "2026-12-07 18:04",
-    "timestamp": 1796634299,
-    "summary": "SK하이닉스와 TSMC가 젠슨 황 리스크에 대응하여 공급망 다변화에 주목한다."
-  },
-  {
     "company": "Samsung Foundry",
     "title": "삼성 파운드리, 현대차 차량 칩 2나노 생산 논의 - 지디넷코리아",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fd1F4N0tkZDdXUUdEZzFlVFp6YzRId3ByUThrQTdhcjI3Q3QyX0FZWDVEdGxON2dsM29jeE9WTGtLVklfVnlLRHdkUGI1LThhZ3cyQkR3?oc=5",
@@ -1864,28 +2224,12 @@
     "summary": "삼성 파운드리가 현대차 차량용 칩을 2나노 공정으로 생산하는 방안을 논의 중이다."
   },
   {
-    "company": "TSMC",
-    "title": "트럼프 압박에 TSMC·마이크론 '굴복'···삼성전자, 美 입지 위축 우려 - 서울파이낸스",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Yano3Ynp1dFpBQjAwSXRNLWpVcG4tcUQzUExlYlBFYlRidllkTjhCZ2Q3OVFlMGVZT1l3bi1kTHVGRm1BTThac2NFRE1xT2Q4ZmZlQXdjSnAydzBKVG9UaUdVWHZhbVlJbmc?oc=5",
-    "published": "2026-12-07 17:00",
-    "timestamp": 1796630400,
-    "summary": "트럼프의 압박으로 TSMC와 마이크론이 미국 투자를 결정하며 삼성전자의 미국 내 입지 위축이 우려된다."
-  },
-  {
     "company": "딥엑스",
     "title": "딥엑스, K-NPU 첫 '200만불 수출의 탑'…수출 1년 새 6배 - 뉴스1",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QY0lCQjE4UGpxcGE0WWljZjJDaVo4WHYzVmk0WHpPdVlJRlpHSWYzVk9IS05HVGYwT29ESklkdmdKZkZuYU9yOWlzOTJHX1B6TmViVFY2RmpGbE83?oc=5",
     "published": "2026-12-07 16:54",
     "timestamp": 1796630074,
     "summary": "딥엑스가 K-NPU 기업 최초로 200만불 수출의 탑을 수상했다. 수출 실적은 1년 사이 6배 증가했다."
-  },
-  {
-    "company": "TSMC",
-    "title": "TSMC, 1.4나노 개발 공개·삼성은 2나노 고도화⋯AI칩 수주 경쟁 - 아이뉴스24",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XNFAxemFRQkF4c3FZdmdnbDBNdVU1dFg5bGxCc0lQdXVpdzZiWDZkQXhrSU9sdVJRWm9xSC1UdXRQZ015bDNqM2JsWQ?oc=5",
-    "published": "2026-12-07 16:54",
-    "timestamp": 1796630044,
-    "summary": "TSMC가 1.4나노 개발 계획을 공개하고 삼성전자는 2나노 고도화에 집중하며 AI칩 수주 경쟁을 벌인다."
   },
   {
     "company": "Intel",
@@ -1928,28 +2272,12 @@
     "summary": "테슬라가 반도체 로드맵을 수정함에 따라 삼성 파운드리의 가치가 상승하고 있다."
   },
   {
-    "company": "TSMC",
-    "title": "트럼프 압박에 TSMC 백기…다음 타깃은 ‘K반도체’ - 뉴스토마토",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50WmlEZ2FXeHVxMGFaazJvd2VaODZZUEtxa0xKeU1nQmNiMzB4OURPcXF0ZUp6LU1BOGFMblRPblJHV1oxZUdQV1VjenZHd21kRHI0ZTgtWmFYdTRFOHJXRg?oc=5",
-    "published": "2026-12-07 14:40",
-    "timestamp": 1796622057,
-    "summary": "트럼프의 압박에 TSMC가 백기를 들었으며 다음 타깃으로 K반도체가 거론된다."
-  },
-  {
     "company": "MediaTek",
     "title": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어 - GeekNews",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ablY2RmJWSFFhOEhxa0E1dmhobmJSYVZ2dlM2Q0o1M2RjWGZrYUpqNEQ5SWlyS09xVlJiTzJnR0RFc0Jud3ZCb2RmVQ?oc=5",
     "published": "2026-12-07 14:36",
     "timestamp": 1796621765,
     "summary": "MediaTek의 MT7601U USB WiFi 카드를 위한 오픈 소스 펌웨어가 공개되었습니다."
-  },
-  {
-    "company": "Intel",
-    "title": "바이오스타, 인텔 와일드캣 레이크 기반 산업용 팬리스 PC ‘MS-U304’ 공개 - 뉴스탭",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XODhlSlR3dGhBTk5FQ0k2YzRkQmJaWmlMZl9XZ3JSRmFSOFV1YkpZb0t6enp1c1FWZ2VjdExZLUZuOGhNQzk5Y0JKRERPVWluUFo1QWdWNFB4OXlUZ3VheXgxV010cTl3Sl9DUg?oc=5",
-    "published": "2026-12-07 14:20",
-    "timestamp": 1796620843,
-    "summary": "바이오스타가 인텔 와일드캣 레이크 기반의 산업용 팬리스 PC 모델 MS-U304를 공개했다."
   },
   {
     "company": "Groq",
@@ -2000,28 +2328,12 @@
     "summary": "키오시아가 시각적 AI 기술의 정확도를 높이고 해석 가능성을 확보한 새로운 기술을 개발했다."
   },
   {
-    "company": "Intel",
-    "title": "인텔, 워크스테이션 GPU ‘아크 프로 B65 슈퍼’ 출시 - 캐드앤그래픽스",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXNEM0VKY1MzTTZfUjlwV19ZcGlBSS1uNDM4N3gyRE43b0J2OTFyN1Bla1RTcEhmRTIwU0F3VEU5TF9kWC1CeEFTbzU1T1FKd0ROSHZpQ3Q2ZnRlVlpnVTlCRGV4R1N0WWdqZW5zR0c4YnJ6dDRrTzZOcW5EVUNTYm9McWZyU3RHWVhZY3l3?oc=5",
-    "published": "2026-12-07 10:20",
-    "timestamp": 1796606420,
-    "summary": "인텔이 워크스테이션용 GPU인 '아크 프로 B65 슈퍼'를 출시했다."
-  },
-  {
     "company": "Tesla",
     "title": "주간 테슬라 뉴스: 머스크의 사이버캡 승부수, 반도체 문제, 유럽 판매 회복 외 - Benzinga",
     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOZ3N5bjV1Mk1jaGFtQ3FDZ1BNcFVRd2ZSUnRiTHFNR2YyWkM5Q18zRW53Vkd1TTZDbzU0TnpxMkhqVndEcmRuQmNLLVp4X1NDM0pOWHlyYWoyRHRFR0lWTjhVRlJCOXFfUG5wSmFfWXI4cXdsQW0zT0UySnNzWDR6SlNROG0wT19BOFgxLWw1YnBEME1LMDNPMEtwV2tSS0lrS0tTYVBZNkNUbTZJYnplMkM3UVpZckItMUh2NHRHeHAxelNHdjFCZ3dNMmFhY2FxTjM5el9ZVVlYampnUEU1WnFNTDhPVkVsemIxVjI1R2hXQTZFRTQ1eUpmbjhFOS1Ob21jYjc2VlBzbGdiZ2JWaXRLbnFFdGNxWEhHMW5nR25ObkhlM3UxbGlwV2dTdHFqVDUzbnNURnV6Wkd2Ny04aEJDajVtNjV1ZHhhN1NaX0Z6V2lLSlFz?oc=5",
     "published": "2026-12-07 10:13",
     "timestamp": 1796606015,
     "summary": "테슬라의 사이버캡 전략과 반도체 관련 문제, 유럽 시장 판매 회복 현황을 다룬 주간 뉴스이다."
-  },
-  {
-    "company": "Intel",
-    "title": "인텔 하이퍼스레딩 결함 확인, 여러 세대 CPU에 영향 - 디지털포커스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBod0t3cm5SbnRvRlZlU1NjdHFRRDhoSmh6a0J0ZFZuV1ZyUnNWcXNob0lUYURPbDN2MHh6LUdJQUVfWkJlMWo1WENNT3dWRk5WaTIxdWRVUlp6S2V6NEo5c3hROTNaVVI2VHI4SV9uYUo?oc=5",
-    "published": "2026-12-07 09:48",
-    "timestamp": 1796604536,
-    "summary": "인텔 CPU의 여러 세대에 걸쳐 하이퍼스레딩 결함이 확인되었다."
   },
   {
     "company": "딥엑스",
@@ -2280,14 +2592,6 @@
     "summary": "AMD가 NVIDIA의 DLSS 5 기술에 대응하기 위한 새로운 기술을 개발하고 있다."
   },
   {
-    "company": "AMD",
-    "title": "ASUS XG Core 리뷰 Radeon RX 9060 XT LP 16GB GDDR6 및 AMD FSR 4를 사용한 게임 테스트 - GameGPU",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM1pnWlJZNG1SaEltVU5nXzQyd21IaHNocE5kYnRyNFk0STQzWWw4YWR4VFlxYjFBS2c1aF91aERacFo5dVU1Qzd3alZiQ2FLOFRnNkxydHVHbHRsOFBmMFRVMG5jMkZCMVgyYWtsWUltX0t0YjFZc2xsdzg2NXpGTm1Ub3BhcUQ4aWNFMXdqNzAxSHFKemhjanJMTDN0bUItZ29tTTI1S29iYUUzRkZtMzJ5Wi11V2F5Q0NpVlpTRHJ6UExqM1kzaXJyQk1hREZv?oc=5",
-    "published": "2026-12-06 00:47",
-    "timestamp": 1796485641,
-    "summary": "ASUS XG Core를 통해 Radeon RX 9060 XT LP 16GB GDDR6와 AMD FSR 4를 활용한 게임 테스트가 진행되었다."
-  },
-  {
     "company": "Qualcomm",
     "title": "2026 강릉 ITS 세계총회 퀄컴 부스(사진=퀄컴) - 전자신문",
     "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxNT216OS1jMEcxdWNpaGMxeG1OeV83SnRlNXlNX2JMdXRhcmQ5Q2s1X3RTVU5CSVRZUXl2ZlZOaGdlYmJNei01dURhTHgwWjBCU2NlNm9KSmtlZWU1bjlpZzB4dFFnZDRTdFdXSE1iWHhPb2xxZlBZcDBnWXhLcTNPZDhEc1ZweHByTXFibWdYRTNLYVNaSXBsSHNybmhKMWlzcXNRSll6dWhqb0oyMk9jT3M3TXNSOWRsZzJRQmNUdEVPLUY0ekxJbzA0X0xEWTVNZFZkSnZIX2pKMFZrWE5MOWJIQVNtSXFSU2hYYjlOQmhVVnpwUUdRWGhhYjRpTldkTkNGSUprRHBsbzJvQ1RsVGpxOU1ScGxCOFBIQzBrbllDSDhQaV9MQ0g5WC11RnpGMFlZbDhUNGxFTG41QVk3YXNLQ3l6eXo3VDh2dUJYblRpZ0NsS3A1ZGRDN0F4a0FOTTVNcTV5T1lkNTVZdEZhQXR4WF9sX2dCOXd3eG5BU29iNG5TS3JEWTQ2UFVvaEx4RUpxMDFXVGV5WEpIVkZvQlBiZTctWEdHUXBKUnN0R1BaZFNQWEFfdmhqU1NWQ2hTT3RjNWRCRW02NTRQRmg4WGp3QW1STnlnTmNyV1pXUERibzN0Q1BxcWRzekd5eXBWZUNpV0pwN1oxU21PVGhOZnZuU1M4V0h3YkdrREc4Q3JKMDdVVTNqeGYzTzJMYzNQRDJob1lUOTdEbDAwWmprSy14aDY1UThVbkpHMXhIcHNpdVl6NWFFbGpNa0l5MzJJdWFfUTFnTVpESG1Sb3Z6VXAzcTB1WVZodWNEaGxFdUFxNzNzb25ITFRpSVMxMW9uZ3kzTzlNMDJPU3RoT2VkOXRaTER3UQ?oc=5",
@@ -2318,14 +2622,6 @@
     "published": "2026-12-05 20:05",
     "timestamp": 1796468719,
     "summary": "스위스 제네바에 위치한 ST마이크로일렉트로닉스 본사 사진이 공개되었다."
-  },
-  {
-    "company": "AMD",
-    "title": "서린씨앤아이, 게일 PRISTINE V JEDEC AMD DDR5 메모리 출시 - 미디어픽",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrc0xsaVJSVXZkSFpSNU55QjRpMEVHWlp1cnBZaUlWY0dTTWpvTDhKUW5rdVRObmQ5eU1OTmp6WHJrRVM1aGJyZ1A5bkJQTk13R0ZjZl96eWpfTVVTN3B2c01lY1lOSkI0X0dV?oc=5",
-    "published": "2026-12-05 18:03",
-    "timestamp": 1796461429,
-    "summary": "서린씨앤아이가 JEDEC 표준을 준수하는 AMD용 게일 PRISTINE V DDR5 메모리를 출시했다."
   },
   {
     "company": "Microsoft",
@@ -2400,28 +2696,12 @@
     "summary": "퀄컴이 2027년 MWC에서 AI 코프로세서를 공개할 예정이다."
   },
   {
-    "company": "AMD",
-    "title": "AMD의 잭 후인, 신경 렌더링 계획 재확인… FSR 4.1가 구형 Radeon GPU에 적용된 건 “사랑하는 마음에서”라고 밝혀 - Mezha.net",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSG1XLU40ZVd3MDJ1NnpJREpFZDBkQ0tsenUzbW8tN2w3Mldjcmd6dkdWQUNUX1ZOVldkaTZkenA4dlFYUkVUZkgtajlSZTRvZFFQNXctcnI1Z2hUZkVnOWRBcG5RUVJ4SWZJU2toNnV0MVp2V2d6Q09SY0lHWkg4cEFGN3ljcVozVWc3N2tiWUZMUFVMTmp3?oc=5",
-    "published": "2026-12-05 05:24",
-    "timestamp": 1796415840,
-    "summary": "AMD의 잭 후인이 신경 렌더링 계획을 재확인했다. FSR 4.1의 구형 Radeon GPU 적용은 사용자들을 위한 결정이라고 밝혔다."
-  },
-  {
     "company": "Broadcom",
     "title": "브로드컴(AVGO), 9일 실적 공개 앞두고 AI 반도체 성장세에 이목 집중 - 제민일보",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wU3h2bnpzM1RTX21wRlFoSmFoMWprNUlCMl9NbU1lbDhYZ3R6dC1EQzk2dmwzXzdja3hSYUhrejBNazBhclFNMXJRUUg4ZG8tQ1h0TENLMnlXZjZvc3R3cTNsOXd5bG8?oc=5",
     "published": "2026-12-05 05:16",
     "timestamp": 1796415398,
     "summary": "브로드컴이 9일 실적 발표를 앞두고 있다. AI 반도체 분야의 성장세에 시장의 이목이 집중되고 있다."
-  },
-  {
-    "company": "AMD",
-    "title": "AMD-伊 제너러티브 바이오닉스, 유럽 최대 피지컬AI 허브 만든다 - 로봇신문",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0OVU2TGVWbWNDZVNrbjBXeHk1MHU3M19LenluWmwwWGs0Y3ZucF9vTUpBLTJ2aVpOMGxGR2xuWUJkOGNoNlNGOHFBbUR3bHU1Z1hhR3Jxby1uM0ZhQ3lKY3RTTXdxdDlTOU9Rbg?oc=5",
-    "published": "2026-12-05 04:03",
-    "timestamp": 1796410988,
-    "summary": "AMD와 이탈리아 제너러티브 바이오닉스가 협력하여 유럽 최대 규모의 피지컬 AI 허브를 구축합니다."
   },
   {
     "company": "Tesla",
@@ -3496,30 +3776,6 @@
     "summary": "NXP가 UBS 기술 콘퍼런스에 참여하여 성장 및 마진 개선 전략을 발표했다."
   },
   {
-    "company": "Amazon",
-    "title": "아마존, 오픈웨이트 AI '에르고' 공개…17조 추가 자금조달 - 머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DaUYzY25vYXpFd2VTUzVOWU4zVUI3MmFJc2lYR09fd0dPdTBrNVhzMHlLenpMWWpvUERqNHF1ZWMzY1FGT21HTGRacjY4MDhGRzJmU1RPcFpFTjAyRjg5MGJOOTVUeXVSYWdCcGpB0gFuQVVfeXFMTkNpRjNjbm9hekV3ZVNTNU5ZTjNVQjcyYUlzaVhHT193R091MGs1WHMweUt6ekxZam9QRGo0cXVlYzNjUUZPbUdMZFpyNjgwOEZHMmZTVE9wWkVOMDJGODkwYk45NVR5dVJhZ0JwakE?oc=5",
-    "published": "2026-12-02 07:14",
-    "timestamp": 1796163266,
-    "summary": "아마존이 오픈웨이트 AI 모델 '에르고'를 공개하고 17조 원 규모의 추가 자금을 조달한다."
-  },
-  {
-    "company": "Amazon",
-    "title": "아마존 EC2 C9a가 6세대 AMD EPYC 프로세서에서 프리뷰를 시작했으며, AWS는 CPU 추론 속도가 최대 37% 향상되었다고 밝혔습니다. - StorageReview.com",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3V4Ri1MM0dEaG5CZnRWQVkzajVFVFZycC1FRDNaOTJuTXkwQ3NfOXF1akI2M2d4NklVVUJQTDc4Qk9ndHdMR29UbnBnajRidGdUWFFyblZwSE9FbzRUazhaQ3MwSFpqblpVbkItbExmbWVma3dmQlZwb2t3dFVITTdxeTJ6TnhkaVJ6M0cxbmhyLWpOMXFpLTA3ZXlOZkVTWEMxLUdQdGZ2UzNCZnfSAbMBQVVfeXFMTzR1NzJxblRLSzVCTWtrdHQxbkdaczFEV0Y4OGI3VmZGSDJwYzhHWkl4RmRycDQtZllGTXcxdkNIZmRveU1DNm0tMEVMQ3VmRk5acmlmR1pjUWVhSzQxYktJRF9pdldlcTNEOFdMbm1RVHVicHE0Y1BlYXBJVlZHbDk2SEl2TndSd0Z3TVdfX3RKXzZXLWtYTFdaWmpIdmhhemtmVWY5MFJYVGZmWmlhMVRhSXM?oc=5",
-    "published": "2026-12-02 06:04",
-    "timestamp": 1796159058,
-    "summary": "아마존 EC2 C9a가 6세대 AMD EPYC 프로세서를 탑재하여 프리뷰를 시작했다. AWS는 이를 통해 CPU 추론 속도가 최대 37% 향상되었다고 밝혔다."
-  },
-  {
-    "company": "Amazon",
-    "title": "아마존, 자체AI '에르고' 공개…中주도 개방형 모델 시장 도전 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41TGQzSVlaZVlkRzJNNUpQR2pKUi1oYVdWR1VtbUVURXAwZVlNekh5ei1GaHRVRjZQMk9TdUxYUGUzM1gxWTlIYlgtUEE4OWxGbjc1OXQwWjBIMzUzRzBiT9IBYEFVX3lxTE41TGQzSVlaZVlkRzJNNUpQR2pKUi1oYVdWR1VtbUVURXAwZVlNekh5ei1GaHRVRjZQMk9TdUxYUGUzM1gxWTlIYlgtUEE4OWxGbjc1OXQwWjBIMzUzRzBiTw?oc=5",
-    "published": "2026-12-02 05:32",
-    "timestamp": 1796157165,
-    "summary": "아마존이 자체 AI 모델 에르고를 공개했다. 중국이 주도하는 개방형 모델 시장에 도전한다."
-  },
-  {
     "company": "칩스앤미디어",
     "title": "[종목 브리핑] 칩스앤미디어, 자사주 소각일 2일로 앞당겨 - 비건뉴스",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01cFdOVlNlOXJzTFBIcW5mb1cyajdjZkgyLUNjNnNIM1RreW1neXkzQjZOLUpzSElVUm1wSkpNcDh0SnM1OXdCRUZrcXFzTk9UZXo4NXJFU3AtVXU0SlZzcW1BamJjZw?oc=5",
@@ -4504,14 +4760,6 @@
     "summary": "제주반도체가 베트남 후공정 법인 출자를 결정했다. 해당 기사는 기업의 사업적 투자 활동을 다루고 있다."
   },
   {
-    "company": "Qualcomm",
-    "title": "퀄컴, 국내 이공계 대학원생 우수 논문 34편 선정… 장학금 7900만원 지원 - Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdlZqdVdRNDM4VFlaTFp5UnF4N2Ntbmh2WXB6c0lJal83UHVvaXlCM2tqT0FQZ085TzNRM1FidWROSDlBZEJ6em5ET0VzYWNvNF9OekVwdFpKYVJRTlpaMlo3ZHNzV3FETlFBUmhyZXJmUW95SGU1ejFwb3hobFJ5N3hn0gGWAUFVX3lxTE5jZjFkSFktTWV1SlJnZ1Flb3RYNUxWajk2aTFidjVpZWFXU0xzc3ZHM0FwTmdwMlR6NFhsVmRvV21sSnh5bzBzR1NTSGU0UWxaQVZqREYwaHhvZGtiWF9xaUJKSmtSNlV4Rm9xZC1ldTZBUmktSndlMTB6aFROUEZNMV9FbFlPeDl6VzFjZUExTEZUaGxvZw?oc=5",
-    "published": "2026-11-26 14:41",
-    "timestamp": 1795671660,
-    "summary": "퀄컴이 국내 이공계 대학원생 우수 논문 34편을 선정하여 총 7900만 원의 장학금을 지원했다."
-  },
-  {
     "company": "파두",
     "title": "파두, 204억 규모 기업용 SSD 컨트롤러 수주…지난해 매출 22% 수준 - 뉴스1",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NM2RrTXlIajIxSnczMkRlUkdqZ1EyNFhGMTlFcy1oX2FJNFZ1aHlRS1IzZWVTQmUxYm1TaXFVMTg4UmxHRk94V01TZEZ3X283V3NVWnZtRWgzN1JwLV9jV0lvc3k?oc=5",
@@ -4638,22 +4886,6 @@
     "published": "2026-11-26 07:32",
     "timestamp": 1795645920,
     "summary": "코어위브가 메타의 데이터센터 GPU를 담보로 45억 달러 규모의 자금 조달을 추진한다."
-  },
-  {
-    "company": "Tesla",
-    "title": "스페이스X·테슬라 합병 급물살…한미반도체·HPSP 연결고리 - 핀포인트뉴스",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1veGJ2dVV4clhfZXQzaHJoVEYza2JvOEZEc0VRNHFZV3o3ZmJKRVpFSTVrTV9hazNFcVJLUWpCZUtnYXFRbWVMMzJIX1hYUG56a0FLQU1LS19TZnpkRkpRMWd4cVVtU082dVZ0YnBobU55NjFmcXZR0gF3QVVfeXFMTW94YnZ1VXhyWF9ldDNocmhURjNrYm84RkRzRVE0cVlXejdmYkpFWkVJNWtNX2FrM0VxUktRakJlS2dhcVFtZUwzMkhfWFhQbnprQUtBTUtLX1NmemRGSlExZ3hxVW1TTzZ1VnRicGhtTnk2MWZxdlE?oc=5",
-    "published": "2026-11-26 07:23",
-    "timestamp": 1795645411,
-    "summary": "스페이스X와 테슬라의 합병 논의가 급물살을 타고 있다. 이와 관련해 한미반도체와 HPSP가 연결고리로 언급되었다."
-  },
-  {
-    "company": "Apple",
-    "title": "스마트폰 최악의 보릿고개…삼성·애플·샤오미 대응법은 - 아이뉴스24",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LOWs0bG5RUzNOano5R1JLdkItcHNxUGpXNm1sMEsxTjl0YXBEOE52WXAzcGVsWm5QejFERTFzODZGUGZSNHNhM1ZISQ?oc=5",
-    "published": "2026-11-26 07:00",
-    "timestamp": 1795644000,
-    "summary": "스마트폰 시장의 침체 상황에서 삼성, 애플, 샤오미가 각자의 대응 방안을 모색하고 있다."
   },
   {
     "company": "Microchip",
@@ -5352,14 +5584,6 @@
     "summary": "에이디테크놀로지가 HBM 공급난으로 인해 실적에 영향을 받았으며, 4분기 반등을 목표로 하고 있다."
   },
   {
-    "company": "Google",
-    "title": "구글, 우주 AI 데이터센터 구축 위해 블루 오리진과 계약...2029년 위성 발사 - AI타임스",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SU1ncEdtRUNITFg3UmpucFJPaDVxSEVCTVVUQVAtek92T3F1SXlDR3l2dHltbUk0MUR6OUpmbzRXQ2c3VXNxbDdSOU5OcGljLTZjZGZKNGZKblpHc29qT1NFM0RvNlBOZmc?oc=5",
-    "published": "2026-11-20 13:44",
-    "timestamp": 1795149843,
-    "summary": "구글이 우주 AI 데이터센터 구축을 위해 블루 오리진과 계약을 체결했다. 2029년 위성 발사를 목표로 한다."
-  },
-  {
     "company": "퓨리오사AI",
     "title": "‘국산 LLM과 NPU로 AI 추론 실증·사업화’··· 업스테이지·퓨리오사AI, 협업 스타트업 모집 - 동아일보",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zaVpndi05aHhNdERCQ2kxSnNCQnptaFZlQjB6dVV6Y19Ld2stdjAzUjlfajRJNzRGWWdodjh4VGlMQXBkUC1DUFRLWnAyRnJtLTZ5THlpM1laRGxzbmt2X1hTZ1Jud9IBZkFVX3lxTE4zaVpndi05aHhNdERCQ2kxSnNCQnptaFZlQjB6dVV6Y19Ld2stdjAzUjlfajRJNzRGWWdodjh4VGlMQXBkUC1DUFRLWnAyRnJtLTZ5THlpM1laRGxzbmt2X1hTZ1Judw?oc=5",
@@ -5712,14 +5936,6 @@
     "summary": "현대차그룹 계열사인 보스턴다이나믹스가 글로벌파운드리 반도체 공장에 아틀라스 로봇 투입을 확대한다."
   },
   {
-    "company": "딥엑스",
-    "title": "딥엑스 NPU 탑재 제품, 대만서 우수제품상 수상 - 디일렉",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03c2Z0RUs4Wm11ZVVmMG14cW8yUUkySktxTDI1N2FQTF9QblVCVlFtZUNYdHhueXZIblRVM2hTbmU0MW9hcURHdm1OU2tLaG9zOXc3em1DMVB4MUtRdjREN3ZWTnhVZw?oc=5",
-    "published": "2026-11-18 17:08",
-    "timestamp": 1794989325,
-    "summary": "딥엑스의 NPU가 탑재된 제품이 대만에서 우수제품상을 수상했다."
-  },
-  {
     "company": "Kioxia",
     "title": "SSSTC PQ2는 KIOXIA BiCS FLASH 8 QLC를 산업용 M.2 SSD에 적용하여 최대 7,000MB/s의 속도를 제공합니다. - StorageReview.com",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWJuQWhHeEdHWWhiaHB6cnpqX3ZqWkYwWllxVURPUUZrd1Q3ZENwUUJDWEF1VWZubDRtbFRsOGppaHFONFpUTkdpT1VRUTJZQmZIc0J0MmJKckUwLW11MTFDWlJKOWpYWUlqVmdLTEsyLUtXMHhHU0FZWUp4NG1JeTcyOVZqZXpKX0JNM2NkS1QzZlNIZ2t0MDVZTU81MS0xVU43ctIBqgFBVV95cUxPdHJoMy1DLWkyTTZ6NUdlQzV4VGp4YUM4OUdyN0JlLU45RGh1c3Fhb0pZOUJpYWpUVlRLZ3FrYWg2TmthVDBUeFc3UG1qZ1QzNklzZm5YNEV6RWpPY0oyLTJmd0pCbjFmNnU1LWRoX1FsQlhGUTFOOThadWdFU2hoTmFKX2J0QndVeHFDSXJQRWFPQ2VVTDJRN3NnYnlyWUo2ejdkZDRvYkZRQQ?oc=5",
@@ -5742,14 +5958,6 @@
     "published": "2026-11-18 16:55",
     "timestamp": 1794988503,
     "summary": "보스턴다이나믹스가 자사의 로봇 아틀라스 생산을 위해 글로벌파운드리의 반도체 공정을 활용한다."
-  },
-  {
-    "company": "Broadcom",
-    "title": "Good News for Nvidia and Broadcom: Anthropic’s IPO Brings “$60, $80 Billion of New Capital” - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlpRZmdrZEpmZnNxQUF5ekJwM2R6Y2JKT1NYclZBbzhlTVR0Q1ZjcUV4QmFUTDVOTG9CNUNVWGhJVVBxMU02ZWhZRmVHbmNiRzJyZkl5WFNsbHhXTmpMX1I2dlFZUnVpNkFXcGFNLTBzYkpjenJtVThVTVpZOFhzS2FrR1c1Unpiay11bEY5eElWRzJUN00yc0E1a0piTGdTT3ZLZW5xZnlCWWtQTkxJNmxYSlM?oc=5",
-    "published": "2026-11-18 16:52",
-    "timestamp": 1794988350,
-    "summary": "앤스로픽의 IPO를 통해 유입되는 대규모 자본이 엔비디아와 브로드컴에 긍정적인 영향을 미칠 것으로 언급되었다."
   },
   {
     "company": "Microsoft",
@@ -5800,14 +6008,6 @@
     "summary": "세미파이브가 HBM을 사용하지 않는 AI 반도체를 개발하며 3D 적층 기술을 공개했다."
   },
   {
-    "company": "딥엑스",
-    "title": "\"대만이 뽑은 우수 AI 제품 두뇌는 한국산\"…딥엑스, 글로벌 완제품 탑재 입증 - 아시아경제",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUpYel9rbGhFWVZ1WkpaQmdrYTRYYUVoVWZac2FIdHNZemw5NGstbWdIUThBRnFMbndIZjBmNm1PU1ZJVXEwWmEzX3ZpdnRjNTNqM2h3R3Brdk5wOTFoODhEMW5DT3JVczA1dEtlQVo3VHJWNFNvOTBkOEVxc1JleVpn?oc=5",
-    "published": "2026-11-18 13:53",
-    "timestamp": 1794977580,
-    "summary": "딥엑스의 AI 반도체가 탑재된 제품이 대만에서 우수 AI 제품으로 선정되며 글로벌 완제품 탑재를 입증했다."
-  },
-  {
     "company": "GlobalFoundries",
     "title": "[오토 뉴스브리핑]보스턴다이나믹스, 글로벌파운드리와 협력…아틀라스 현장 테스트·스팟 확대 적용 - 아시아타임즈",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oczZLb0Vrczl0VHJXZElLSU4wcVoydUlINURjZHNfZldpS1M3YTNSdk84VVQyWWNrbHR5U3o2M3poZXBaOUVJMTUyXzBKUVFraW9wRGlIZzlZZS1qSFE?oc=5",
@@ -5830,14 +6030,6 @@
     "published": "2026-11-18 11:50",
     "timestamp": 1794970230,
     "summary": "보스턴다이나믹스가 글로벌파운드리와 협력하여 반도체 공장에서 로봇 '아틀라스'의 현장 검증을 진행한다."
-  },
-  {
-    "company": "딥엑스",
-    "title": "딥엑스 NPU 탑재 에이페이서 제품, 대만 우수제품상 수상 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByck1VQ0NUM0lyUmw4dFRLVE1QQmJVYUotTWdKNnNsNE80YVFHVm1jRnRjVm1yZ21tSVBGVVJsY2UxMl9HV0hfZU83R1dJS3h3TWxZcTRGdEhyR25zaWliN9IBYEFVX3lxTFByck1VQ0NUM0lyUmw4dFRLVE1QQmJVYUotTWdKNnNsNE80YVFHVm1jRnRjVm1yZ21tSVBGVVJsY2UxMl9HV0hfZU83R1dJS3h3TWxZcTRGdEhyR25zaWliNw?oc=5",
-    "published": "2026-11-18 11:39",
-    "timestamp": 1794969580,
-    "summary": "딥엑스의 NPU를 탑재한 에이페이서 제품이 대만 우수제품상을 수상했다."
   },
   {
     "company": "리벨리온",
@@ -6134,14 +6326,6 @@
     "published": "2026-11-17 13:46",
     "timestamp": 1794890817,
     "summary": "세미파이브가 로직 위에 D램을 쌓는 AI 칩을 설계하여 내년 1분기 테이프아웃을 진행한다."
-  },
-  {
-    "company": "Broadcom",
-    "title": "SemiAnalysis, AI 가속기 칩 전망 하향: 2028년 지출 28% 삭감…엔비디아가 대부분 부담, 브로드컴 영향 최소 - PANews",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oSmdZRGdXMVRhYmRXVmVtS1BZMHZPQy1fS2EwSzY0aXpMUF8wUl9yLXVSYmpKbnJBSzRyNjdseWw2UDNPOHEtVWRsUGNrSWMyZkMxTmFfLXl4WHUzVnFsUE1iZEQ5TUFDcVQ3bUJ4RTRSNmg0Mnh2d0xhS3BGWTQ?oc=5",
-    "published": "2026-11-17 12:05",
-    "timestamp": 1794884708,
-    "summary": "SemiAnalysis가 2028년 AI 가속기 칩 지출 전망을 28% 하향 조정했다. 해당 지출은 엔비디아가 대부분 부담하며, 브로드컴에 미치는 영향은 최소화될 것으로 분석했다."
   },
   {
     "company": "엠씨넥스",
@@ -6504,14 +6688,6 @@
     "summary": "샘 올트먼 오픈AI CEO가 삼성전자 DS부문 AI센터장에게 코덱스 마이크로 키보드를 선물했다."
   },
   {
-    "company": "OpenAI",
-    "title": "오픈AI, 대리 결제 지원 ‘챗GPT 월렛’ 공개…카드 3사 협력 - 한스경제",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTGY3NmtDazdIeE1uRlJIZUlXVHRyQWdXZ3dUTFM4MnF6QXJEODRScm43VEhUNjdOZ0t5U0F5UXBGTmVEVDVDSjRTV3kyb2pMZkZPc0dpbmVZWTlIWmZIMkFFbWlRS0owTVFJ0gFvQVVfeXFMT0RTeWxZOGoyYmJIaGlYVVZpb2x1YnZnajczUHMyN2ZPYXhCYmdfZWJfY0lSMWpOZ1l0YXRqanpRVmlwWWZiYWV1Q0sxcjVwSHBqakRuQUJHdDdvSmM1c1VRRVY2T2JfX0RrRnl4SjFR?oc=5",
-    "published": "2026-11-14 16:07",
-    "timestamp": 1794640072,
-    "summary": "오픈AI가 대리 결제를 지원하는 챗GPT 월렛을 공개했다. 이를 위해 카드 3사와 협력한다."
-  },
-  {
     "company": "Cerebras",
     "title": "\"중국 판매 없이도 AI 수요 충분\"…세레브라스, 시스템 추적으로 우회 유출 차단 - 토큰포스트",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01d05GRUowRzZMTXhWSTZubTZBai0xdHVvYjk1VkpYczc5alBZNzNMOFhiMjdkOFhLVUlZMHltaG9vOTdVZUVGSExyUDF2WHBYajVTYzBRQ0FMemhXUENPN2FFWi1nQdIBZkFVX3lxTE01d05GRUowRzZMTXhWSTZubTZBai0xdHVvYjk1VkpYczc5alBZNzNMOFhiMjdkOFhLVUlZMHltaG9vOTdVZUVGSExyUDF2WHBYajVTYzBRQ0FMemhXUENPN2FFWi1nQQ?oc=5",
@@ -6550,14 +6726,6 @@
     "published": "2026-11-14 06:08",
     "timestamp": 1794604080,
     "summary": "MS가 이틀간 발생한 서비스 장애에 대해 사과했다. 해당 장애는 사이버 공격이나 AI와는 무관하다고 밝혔다."
-  },
-  {
-    "company": "Broadcom",
-    "title": "Broadcom, CNCF 샌드박스에 VM API 제공, 워크로드 적합성 그룹 공동 의장직 수행 및 20개 이상의 파트너사 검증 완료... - StorageReview.com",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPblltVXdvNzJTQ0tQZ0FSdVk4OGhMdzBGd3ZUU2FGTkVmbnJWd0ZTWXpvdEEyMGRKREhaOGk0bnI2TVp2RE9FdWFWVElBOXhqNVE4MlE2YXU4cWVXYkh1SUtfMnR2dWFFYjdWekhKUUdjZTVuMmNlS3JTNUJodDZtV2Zsb3lkaDR0VDBVQ2E4S3dyTFZ6aXc2cS1BbGVhM2s0R2dWMDRzZWxaZWpFbnhJ0gG0AUFVX3lxTE1IYzR4RHd4UDVmNGlYWTlGaXR3N3BEOWFkbF90eUFMYlcwRGJ5c09xLVZpdUt4QkJCRFl4dUZEc292U2pTdVkwOGdVRkk5M2J1WFVacUJNaDdxY1QtRTNLeFFUaG8xQVNHN1NvcHFCal9KMUN0LUIzZS1WU25rcGxTLUVBcnFvR2pmR2JmLW50bC1udHFGMFBKWm8xczg2dURIalFYc2lZLVdueTVvdWs0aXA4Vw?oc=5",
-    "published": "2026-11-14 05:18",
-    "timestamp": 1794601088,
-    "summary": "Broadcom이 CNCF 샌드박스에 VM API를 제공하고 워크로드 적합성 그룹 공동 의장직을 수행한다. 또한 20개 이상의 파트너사 검증을 완료했다."
   },
   {
     "company": "Marvell",
@@ -7054,125 +7222,5 @@
     "published": "2026-11-12 03:44",
     "timestamp": 1794422643,
     "summary": "SambaNova가 GLM-5.3 모델을 SambaCloud를 통해 초당 200토큰 이상의 속도로 제공한다."
-  },
-  {
-    "company": "Meta",
-    "title": "[단독] ‘AI 올인’ 메타, 17년 인프라 수장 교체…AWS 출신에 바통｜Global Money Club - 중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMXhDRTZGT19wYnozN21iUUItMkZleHhwV2xSZWx2UGt6T19XREtyWGsyNlB2N3N4MXJuSVVlMlI1bk9TZHkxRk1KYXJJNENqdkxUVlZ0bmxIclk?oc=5",
-    "published": "2026-11-12 01:46",
-    "timestamp": 1794415586,
-    "summary": "메타가 17년간 인프라를 총괄해 온 수장을 교체하고 AWS 출신 인사를 영입했다. 이번 인사는 메타의 AI 인프라 전략 변화를 반영한다."
-  },
-  {
-    "company": "Texas Instruments",
-    "title": "MCU용 NPU로 엣지 AI 최적화한 TI “추론 전력 95% 줄여” - 더에이아이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44U3JKYjBRd2Q4SzlodjlXQ21iZ0FZeTNoTGtYUHJNblBPTlN1OHFtcFlKN1d4M2NBMmZuRDRGVnVQOE5EbFVKcEh2QUdkQnlNRDVfM0ZUV1Jtb1psQkRFdTA4eGxla2JsOTQ0?oc=5",
-    "published": "2026-11-11 22:53",
-    "timestamp": 1794405231,
-    "summary": "TI가 MCU용 NPU를 통해 엣지 AI 추론 전력을 95% 절감했다."
-  },
-  {
-    "company": "에이비오브",
-    "title": "8개월째 대표 월급 못 준 어보브반도체… 꺼낸 카드가? - 디일렉",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96XzlwdFZkYldNRmJXODlYLS0tVGRoajVadkpIQ1V2bUZjZFFXaV9GeGh4ZjhEQXkxYlN2Smh6eC1wUW9lY0ZQX1hwY19rSXBBVDZ2N1ZDVnh2SXVjd3kxSVZvV0ZZQQ?oc=5",
-    "published": "2026-11-11 18:36",
-    "timestamp": 1794389768,
-    "summary": "어보브반도체가 8개월간 대표 급여를 지급하지 못한 상황에서 새로운 경영 전략을 모색하고 있다."
-  },
-  {
-    "company": "STMicroelectronics",
-    "title": "ST마이크로, STM32 엣지 AI 개발 간소화…모델 탐색·튜닝·테스트 통합 툴 4종 공개 - 헬로티",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LVVB2dERpTWd1d3M4MmRZZVZlUnRFV2h1X2x0Vm4wS1pxUFl4UjNiVk5JeHFobzZNdTlJWjlQa0hELWs4cmRnd2Y2RkJHWnpHLVRhMzNKNzYyQVJaNjVz?oc=5",
-    "published": "2026-11-11 17:55",
-    "timestamp": 1794387334,
-    "summary": "ST마이크로가 STM32 엣지 AI 개발을 간소화하는 모델 탐색, 튜닝, 테스트 통합 툴 4종을 공개했다."
-  },
-  {
-    "company": "Texas Instruments",
-    "title": "임베디드 칩에 NPU 얹는 TI...박중서 대표 “구상부터 양산까지 지원” - 더에이아이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSk1PMlA3c3NyWTZraVBLRVFoSTRCb1F6b08wam9URWNvSXBjWnY5MDljaWZBNHVweGxQZndqU3U1aTJOZDhpdlFTMVJmc1ZJVmtPNlE4TXBaNFpsN2ZsVDYwM3hEbC1iWGg0?oc=5",
-    "published": "2026-11-11 17:05",
-    "timestamp": 1794384341,
-    "summary": "TI가 임베디드 칩에 NPU를 탑재합니다. 박중서 대표는 구상부터 양산까지 전 과정을 지원하겠다고 밝혔습니다."
-  },
-  {
-    "company": "Samsung Foundry",
-    "title": "메모리 호황 뒤 기지개… 삼성 파운드리 `美 빅테크 수주 발판` - 디지털데일리",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mUFVPaVJJNk5zUC0yWlNUUXUzSVVsNWp5NUx1c0tUd04yQXpsYndHVjNBeDkwR09FeWhmM05IOENxUXVWcFB6eHdwR3RiRDVsNFVnaDdpdVhtYlVrTmpyRzlEXzQ?oc=5",
-    "published": "2026-11-11 15:03",
-    "timestamp": 1794376987,
-    "summary": "메모리 반도체 시장의 호황에 힘입어 삼성 파운드리가 미국 빅테크 기업의 수주를 확보하기 위한 발판을 마련했다."
-  },
-  {
-    "company": "퓨리오사AI",
-    "title": "방글라데시, 3500억 소버린 AI에 네이버·퓨리오사AI 기술 쓴다 - 한국신용신문",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aeUpuQ2R6TVFZbVJ1NGF0cGdzdEw0WHlUT0JXcE5FVG9OR3c4WkQ0eVR6MWJpNVpZREtydkRaWHMzSGRFUHA0WUdkVFlXTWpnYW1tdU5mMVFIRUtZQ2FpTzZNb2x4XzZxNHA4?oc=5",
-    "published": "2026-11-11 15:01",
-    "timestamp": 1794376860,
-    "summary": "방글라데시가 추진하는 3500억 규모의 소버린 AI 사업에 네이버와 퓨리오사AI의 기술이 활용된다."
-  },
-  {
-    "company": "파두",
-    "title": "파두 지분 5.04% 공시한 JP모건증권, 보유 목적은 단순투자 - 비건뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RlZzV2plVFFjY1ZMYWtvSXNiTW43TnBFSEZQNnJtNTlpS3FsaFpSOWhWNGhzNnoyNVpFbWdPdHpiczJwRkdLU0xyeG9GVlFMdXluQWNxeDR6cjBGZTFEZl92cUpTdw?oc=5",
-    "published": "2026-11-11 14:49",
-    "timestamp": 1794376192,
-    "summary": "JP모건증권이 파두의 지분 5.04%를 신규 취득했다고 공시했다. 해당 지분 보유 목적은 단순 투자로 확인되었다."
-  },
-  {
-    "company": "코아시아",
-    "title": "코아시아씨엠, 저조도 3D ToF 특허 확보… 로보틱스·전장 비전 시장 공략 속도 - ER 이코노믹리뷰",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiUzVZc0NrUWJ4M1p2cEJueGpuMlBBQ2JEYkVzMWxQS00zSXRWQTJfT3czVEt3VVh6TnhpNWRZeS1wd1p5M0gyT0pCOVUya1ZNTHRYanhiM3Z1ZTQ0T0JSVnFwSDJRTUNZX0hIbA?oc=5",
-    "published": "2026-11-11 14:32",
-    "timestamp": 1794375127,
-    "summary": "코아시아씨엠이 저조도 3D ToF 특허를 확보했다. 이를 통해 로보틱스 및 전장 비전 시장 공략에 속도를 낼 예정이다."
-  },
-  {
-    "company": "아나패스",
-    "title": "아나패스, 8회차 전환사채 100억원 만기 전 취득 결정 - 디지털투데이",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BRHdGc3Z0MklZcGRmdlkxZ2NFQjBXVGJRczZYSW8wUUEyRDg5S1RJTkRFdXpGRHVkVmJDNXZMNXAzRFZZazdieGd2WFdQRjFOX2thTWRPUTc5R3J2aE1paFVyRW5KYzFCd01DOFctZDhOTnFkOGp5dExfQQ?oc=5",
-    "published": "2026-11-11 14:32",
-    "timestamp": 1794375121,
-    "summary": "아나패스가 100억원 규모의 8회차 전환사채를 만기 전에 취득하기로 결정했다."
-  },
-  {
-    "company": "NXP",
-    "title": "NXP 반도체, 통합 로봇 플랫폼 공개…피지컬 AI 개발 기간 단축 - 로봇신문",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Q3FqQnJ5Q0xsUi1QWEdqWDlPOWdaMjI5RXZkcWNBQTFESV95MHFWdjI5UDhDbWdqQi1hTlJXQjI0Nlk0c1gwR0szYUxKVVVPT2VlNnBXdjR5cFlVRHhJc09lSUJfeDNuMWtHVQ?oc=5",
-    "published": "2026-11-11 13:31",
-    "timestamp": 1794371516,
-    "summary": "NXP 반도체가 통합 로봇 플랫폼을 공개했습니다. 이를 통해 피지컬 AI 개발 기간을 단축할 수 있습니다."
-  },
-  {
-    "company": "Texas Instruments",
-    "title": "TI, 韓 임베디드 시장 공략 강화…엣지 AI 기술 포트폴리오 공개 - 테크월드",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtaGtGUTdjRjBwNWZiY2VqN1U5Rl9tUm9ZYUhKQXhyR0lRNk9zOHFLUEJiVVpDRWVweXdEbkVXNHk2S2VGV0VwRmtRQ3gxU1RVV3dMZnhQMEgyUEZwSVRnTllKTy1LVW14?oc=5",
-    "published": "2026-11-11 11:46",
-    "timestamp": 1794365171,
-    "summary": "TI가 한국 임베디드 시장 공략을 강화하며 엣지 AI 기술 포트폴리오를 공개했다."
-  },
-  {
-    "company": "Infineon",
-    "title": "로봇 촉각센서 단가 절반으로…코스모크, 인피니언 챌린지 2위 - 동행일보",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41YlJrR0FNZnIxejlEMHhfcFJpRmpuUEw1ZmJjSHZVckZvMi1MZTFQbG9zYVk1aG9hREVYcDBNeWdoTlR0M3JmRnFFeDBFc0hqbE1HbVRjbzFJNUxCMFVCNnBqdEpSUE5T?oc=5",
-    "published": "2026-11-11 11:10",
-    "timestamp": 1794363000,
-    "summary": "코스모크가 인피니언 챌린지에서 2위를 차지했다. 해당 기술은 로봇 촉각센서 단가를 절반으로 낮추는 성과를 거두었다."
-  },
-  {
-    "company": "Texas Instruments",
-    "title": "박중서 TI 코리아 대표이사, “엣지 AI 시대 임베디드 전 과정 지원” - e4ds news",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9peUl5WERuV0R6RjFBRUJieEtuMEVVUUx2NEhKNkI3cDN0V0VGSGNrY0g5S2ZpT2JtX2J4NTRoWlhhektsNkoxdXB5cHdqZFNMZzNhajF3?oc=5",
-    "published": "2026-11-11 10:42",
-    "timestamp": 1794361352,
-    "summary": "박중서 TI 코리아 대표이사가 엣지 AI 시대에 필요한 임베디드 전 과정을 지원하겠다는 계획을 밝혔다."
-  },
-  {
-    "company": "Texas Instruments",
-    "title": "\"1200TOPS로 레벨4 정조준\"…TI, 95% 자체 생산으로 엣지 AI 가속 - 디지털데일리",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzc0drejhxZk1WZXdyQ3dRcHNnd1pCQ3BDX25iMzV0RGZXdkZnY3dRdUMwOGNCaXBmay04SjI1TGlmc0pYNlItRWR6WVFtbkl0UURRYWZ3ZEp1OWRteWhTaTR4Mzg?oc=5",
-    "published": "2026-11-11 10:40",
-    "timestamp": 1794361258,
-    "summary": "TI가 1200TOPS 성능의 레벨4 자율주행을 정조준하며, 95% 자체 생산을 통해 엣지 AI 가속을 추진한다."
   }
 ]
