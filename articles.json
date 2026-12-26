@@ -1,5 +1,45 @@
 [
   {
+    "company": "Cerebras",
+    "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란 - 지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nZlRiT3lhT2NaUmdiWEg4Q0prSWgta2xtRDBQQjI2MkNJME0tbGRMdE9xXzlPLWIwUHQ1U1huNk10SUZGUjFYSnpMZnI1UC0ydWc4UGdn?oc=5",
+    "published": "2026-12-27 08:00",
+    "timestamp": 1798326002,
+    "summary": "세레브라스가 AI칩 수명 과장 혐의로 피소되었다. 해당 기사는 더미 연산 및 전력 소모와 관련된 논란을 다루고 있다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "엔비디아, 올해만 700억 달러 투자...AI의 '중앙은행' - 헬로티",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFYTh2T1N6aDZQRmlKSkllLV9qWFBIa2xKbGU2Mk5uUW1RbnoyangyOXRtWFZVX1dNSUFlVldXVGZHNzdqc2dxbUEzUzBXcFV4bmYzUUdzYWRCYzNZbHVF?oc=5",
+    "published": "2026-12-27 07:00",
+    "timestamp": 1798322401,
+    "summary": "엔비디아가 올해 700억 달러를 투자하며 AI 산업의 핵심적인 역할을 수행하고 있다."
+  },
+  {
+    "company": "Qualcomm",
+    "title": "크리스 라트너, 애플 스위프트를 만들고 떠난 엔지니어가 퀄컴에서 거는 AI 승부 - Martin Cid Magazine",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOM01HTmlsZkljWVlTV0FsTnFNMjlaN24yc2ZtbWFvVFRxNENKcUw5eDdScGxCejd3amlxT2ZMWnI0MzBYRlpsRUl6M3FxZ2VzWmU3cTFSOUF5UHY1ZTBtQ0t3YkFPU1ZlUncxWW1NOVhzYS1qamIyQWQtNWdiTi1yQXViSWxyVEFMbVJ0UGY5OFBGX0x5c1hWN0tHdkhKNnhIZTMzbnhNNWU3aWpOUG80dTNTVjlBb01hTF9sWUJtWDZ5ZWJBa1RUamFPVGhfOHFRWVd5M3NnYmUteHFFd0owemFDZ2JvdDhKZjFGRzdJbjdFbnRPSlFmX0g4ZG5qTTRCMzEyMDdLTlY2cVloMnpocjA2YURQY0VabWRPN2V1UDhGY3V4SjI4?oc=5",
+    "published": "2026-12-27 05:53",
+    "timestamp": 1798318393,
+    "summary": "애플 스위프트 개발자인 크리스 라트너가 퀄컴에 합류하여 AI 분야에서의 기술적 승부를 준비한다."
+  },
+  {
+    "company": "Intel",
+    "title": "신랑은 신부를 위해 인텔 CPU가 장착된 흰색과 민트색의 PC를 조립했습니다. Core Ultra 5 250K Plus RTX 3070 Ti는 1600달러입니다. - GameGPU",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTNSWndON0dNb3JmSGxJZW9wcUY0Q1VRN1BuZWNpeVRNZ1J1bWttdXZaTVM0ZjJ6aHRuUC1xQnFMV0l0OWVOQXZ4cjl3QWJ5OFVFVjNtSl9NWnBfVlJYVDZIajR3a1NVdnh2YW93RWxwVnRaNjQ2Mm1EOUtJdGVELXNRUVF5bThXR1NDWG4yMDlLVFplYW5pWlFVRnN0bmVpMVJPQlR6MlNUbmFtTVc5NGJMRk5xcWRfTVVsdmxCSnl4WktvVTBkU1Rn?oc=5",
+    "published": "2026-12-27 05:26",
+    "timestamp": 1798316818,
+    "summary": "인텔 CPU인 Core Ultra 5 250K를 장착한 PC 조립 사례가 소개되었습니다. 해당 PC는 RTX 3070 Ti를 포함하며 1600달러의 비용이 소요되었습니다."
+  },
+  {
+    "company": "AMD",
+    "title": "파네시아·AMD, AI 데이터센터 메모리 확장 협력 추진 - AMEET MEDIA",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zY3lxQUFkblBWdGtoUTlPQTRXSHoxVlE0SEx4ck96Q1ZqN2puQTlIeTdpaWdmeU5nQVZSWUIwbUY5X2VQSE04NWo2cHR0MEpMTzdpMHo3UmZTYnRNQVNDUkU4SWU0S1pBQVNIMTFIWUJUYVVuOVR3?oc=5",
+    "published": "2026-12-27 04:28",
+    "timestamp": 1798313280,
+    "summary": "파네시아와 AMD가 AI 데이터센터의 메모리 확장을 위한 기술 협력을 추진한다."
+  },
+  {
     "company": "AMD",
     "title": "무손실 스케일링은 최대 165 FPS를 생성합니다. The Witcher 3 에 AMD Radeon 기본 프레임률 손실 없이 780M - GameGPU",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMXlZV00tbXc0YWZTZmR2WXlLWElmM0pRYnZDTWVIamZ4OWJocl92eWF0aGh4RGlhbDRmRGtCTWlqSmg2VXlsbWoxSHdSUE5Wc08wNUJfbHJCaHlNNXRpMUZfT0NieVk0ZzBPeEZieVl6Y1ZReUhLa2Foc2RIMVg4aE9DS29lQ2J6TDlqWVFnYVE1eGFVMjFEWG4xVUlsMzUtT2w3T2FBNXNCUzR1YUZZSWg3dW5tZGswZjFsSHBLNUZHTzNTNjByNEo1YmJRM1NEbU1Yd3pILTRiaEp5?oc=5",
@@ -22,6 +62,22 @@
     "published": "2026-12-27 01:10",
     "timestamp": 1798301451,
     "summary": "Renesas와 Atom이 휴머노이드 로봇용 반도체 공동 개발을 추진한다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "Nvidia Faces New Test as AI Agents Drive Demand Beyond Chatbots - Radio Seoul",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZQm1nb293R1lOVmV5S0dQOGd6ZE1CM0VGbnBnd3paODJod1dpbkM5X2pIX3JoWkQzSU5meGFCaHk2QjRhWlYwenJVTjFmUnJYVGx6RW1zVHVHZw?oc=5",
+    "published": "2026-12-27 00:41",
+    "timestamp": 1798299679,
+    "summary": "AI 에이전트가 챗봇을 넘어선 새로운 수요를 창출함에 따라 엔비디아가 새로운 시험대에 직면했다."
+  },
+  {
+    "company": "NVIDIA",
+    "title": "자체 AI 없는 엔비디아, 에이전트 시대에도 왕좌 지킬 수 있나 - Radio Seoul",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiVF9rSTlPd2h2ZDh2a2Z1a1EwQ1FJbFo2LU5GSHFNWWR1YVo3bVZ5WGRFOG1CSFVJV1lYemYzVE1uUDJGQVJ1SnZhVDhmSXN3UDE1bEl4N1dZUQ?oc=5",
+    "published": "2026-12-27 00:41",
+    "timestamp": 1798299679,
+    "summary": "자체 AI 기술이 없는 엔비디아가 에이전트 시대에도 시장 지배력을 유지할 수 있을지 주목된다."
   },
   {
     "company": "NVIDIA",
@@ -56,6 +112,14 @@
     "summary": "엔비디아 엔지니어가 지포스 유료 기능을 무료로 사용하는 Open-IOV의 리눅스 편입을 차단했다."
   },
   {
+    "company": "딥엑스",
+    "title": "현대차기아, 로보틱스와 AI 결합한 최첨단 서비스 개발 위해 딥엑스와 협력 - 다나와 자동차",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nRFpGNnZ5NC1ybnVXcWdnanhBZnNFeG8xWkhRNHZLQXhtcDlhdXBZVHpDM1lBaEh6N095WUtnc3dHc2dGdXpJWWVMNHY0MWpOVDVaX0w1VE5HY1Y1Y0E?oc=5",
+    "published": "2026-12-26 21:44",
+    "timestamp": 1798289044,
+    "summary": "현대차기아와 딥엑스가 로보틱스와 AI를 결합한 첨단 서비스 개발을 위해 협력한다."
+  },
+  {
     "company": "Qualcomm",
     "title": "삼성전자, 엑시노스 2700 양산…퀄컴 의존 낮출 승부수 - OBC 뉴스",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJalFsSG5kX0V1c3JqMXVELXMybHFJS3lSTzBSMjVfb2dvZnRFQzZFOEhjLWlSSG5WY1diakFDTEhndnNBWkVVd0NzYThkUzlMU0M3TDFJY2hreTFERlNmZ1dRdWxvc1I0Vnc?oc=5",
@@ -72,12 +136,28 @@
     "summary": "키오시아가 우주전략기금 지원을 받아 우주 방사선과 온도 변동에 대응하는 자가복구 SSD 연구개발에 착수했다."
   },
   {
+    "company": "NVIDIA",
+    "title": "엔비디아, 차세대 자율주행 개발 가속화 위한 DRIVE AGX Thor 개발 키트 공개 - 다나와 자동차",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tRmRwR0xKVFR0OHBZREg5aW1oYlhJWTg1T3FEZ2c5VHBnZ2V6dHE4clNWZGlTX0RwVlc0QWlaRnhQQldXbFo2Q0dMd0Q?oc=5",
+    "published": "2026-12-26 20:13",
+    "timestamp": 1798283607,
+    "summary": "엔비디아가 차세대 자율주행 개발 가속화를 위해 DRIVE AGX Thor 개발 키트를 공개했다."
+  },
+  {
     "company": "Intel",
     "title": "CFD Gaming은 소형 Crowxis Intel Arc A380 그래픽 카드를 295달러에 출시할 예정입니다. - GameGPU",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2pBcG9FcXk2SkVfYnp4VFpMNDNZODBvbHFzU1V5Rm1GMENTTi1URlpLcThpa1BqeVNpWTNVTS1zOXNwRlZHOGxkMjYxZllfNHBLdGVrbnR2RWM1Q2o2aDhNTmpYQ2RQbWFlZlJoUkVfanQ0cUVCS3UxbXh3ZnZ1SUNLaHllTnRtNWZQZE42aFRtRjVzN25MUnVHcnpDVURUaUdiZUpBOWxtZ1hHMy1veA?oc=5",
     "published": "2026-12-26 18:16",
     "timestamp": 1798276562,
     "summary": "CFD Gaming이 소형 Crowxis Intel Arc A380 그래픽 카드를 295달러에 출시할 예정이다."
+  },
+  {
+    "company": "Texas Instruments",
+    "title": "TI, SiC 게이트 드라이버로 전기차 주행거리 극대화 지원 - 다나와 자동차",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tVDZyWGc0NzJxd2lWMDNMbncxcGJPTUljTXQxVWZDM0lhdzFUdC0yaERmRWhzVkxlUzc5VXRxMFJZSnNMZWlxRko3UExBeFNzOEdaN3R5NGt6LS1paWc?oc=5",
+    "published": "2026-12-26 17:37",
+    "timestamp": 1798274250,
+    "summary": "TI가 전기차 주행거리를 극대화할 수 있도록 지원하는 SiC 게이트 드라이버를 선보였다."
   },
   {
     "company": "NVIDIA",
@@ -480,30 +560,6 @@
     "summary": "르네사스가 아톰과 협력하여 휴머노이드 전용 칩을 개발한다. 해당 칩은 반도체 공장에서 직접 검증 과정을 거칠 예정이다."
   },
   {
-    "company": "NVIDIA",
-    "title": "NVDRIVER는 GeForce RTX 4080 컴퓨팅 벤치마크에서 NVIDIA 공식 드라이버보다 73% 더 나은 성능을 보였습니다. - GameGPU",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0pqdDZJa3hGRnNQc3BiVnZIOTVtMl9qQUkxVjBOLUdpM01wd3RQUWJZcGYwWlpIMlZGMm0xd2FKZlZuaXNneVNBVkVEVi0zWVFKMDQ4bGRXbWhMZGs1cEtnaFdyVmxQSmFBMXdGcDgxd3NGREptNXpYbFpwRUpWZGVPcW5VLWZUcllzb2E1STVkelEwcWVCaFNfc2xYWkVnRFhYdXRQX0d3enV1QmhSTVZDZFI3eEpnRk9kem45cElkQQ?oc=5",
-    "published": "2026-12-25 11:11",
-    "timestamp": 1798164660,
-    "summary": "NVDRIVER가 GeForce RTX 4080 벤치마크에서 NVIDIA 공식 드라이버 대비 73% 향상된 성능을 기록했다."
-  },
-  {
-    "company": "NVIDIA",
-    "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상 - 서울경제",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GVW9Bd1NCalpxWllzOUIydFh3Tk5DWDl2M0sxclQ0WUk2dHNEbmtSMW83bEVqTXZPZm55VVRyRnlrRWJMeGp5NVZMdE9qR1ltNDR30gFTQVVfeXFMT0ZVb0F3U0JqWnFaWXM5QjJ0WHdOTkNYOXYzSzFyVDRZSTZ0c0Rua1IxbzdsRWpNdk9mbnlVVHJGeWtFYkx4ank1Vkx0T2pHWW00NHc?oc=5",
-    "published": "2026-12-25 11:00",
-    "timestamp": 1798164000,
-    "summary": "스페이스X가 내년 엔비디아 칩을 2,500억 달러 규모로 구매할 것으로 전망된다."
-  },
-  {
-    "company": "NVIDIA",
-    "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93emdjX21FOEtxOTFaejVwMjV6eGhJaGV3eWZrbWRGczRrbWJHbHRFZ2Qtb3lmVFBOS0NDaTVzYkZrVUZsNENDVnNQOEFENjBHVzFMZkppYWhuVlnSAWBBVV95cUxOZkhaODVQRzRzSXJKTUxWeEdBb3lHYTQtMnJwdHhQWWpidi03akQ2bFBxUk80VkN4RVRid21ZNk5xUUlybTNyTlBrTHNUTmxkMjFFLVZBQmVZWW9kVGI5ano?oc=5",
-    "published": "2026-12-25 10:55",
-    "timestamp": 1798163713,
-    "summary": "엔비디아가 올해 93조 원을 투자하며, 내년에는 투자 규모가 줄어들 것으로 예상된다."
-  },
-  {
     "company": "Meta",
     "title": "엔비디아 고객사, 메타도 구글 칩 빌린다..TPU 375㎿ 5년 임차 추진 - 데일리카",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JOWVfNS1BNjZfZEwwRXZTajQtMFl6XzZyS29GNllsVFNYd2llTkxsVjREemRpVnZsRUdqRklrak85ZVRfajF2NzdXcW9TRmwtX1ZhUFJqOFEtVEVWLVFsaHZCdGFmU0hadDR4THA5cThQbHlGYlE?oc=5",
@@ -574,14 +630,6 @@
     "published": "2026-12-25 07:22",
     "timestamp": 1798150974,
     "summary": "네덜란드 당국이 사생활 침해 우려를 이유로 메타의 AI 안경 판매 중단을 명령했다."
-  },
-  {
-    "company": "NVIDIA",
-    "title": "NYT “슈퍼마이크로, 엔비디아칩 밀반출 뒷문” 보도 - KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83RFVLalBicFZyNnN0Qjl5MGZvY0N6X2s3NkdTalA3ZWZiMVBYMFNNQVpRMTlOd19oMTY2NEFXQVV6ejg1QTVxbEQzcnRYU1RGVW0yVzJyNlc2emc?oc=5",
-    "published": "2026-12-25 07:05",
-    "timestamp": 1798149900,
-    "summary": "뉴욕타임스는 슈퍼마이크로가 엔비디아 칩을 밀반출하는 뒷문 역할을 했다고 보도했다."
   },
   {
     "company": "Intel",
@@ -1800,14 +1848,6 @@
     "summary": "애플이 중국산 메모리 채택을 추진하면서 관련 업계의 외면을 받고 있다. 해당 결정에 따른 시장의 부정적인 반응을 다루고 있다."
   },
   {
-    "company": "AMD",
-    "title": "SK하이닉스, 'AI칩 성능 최적화' 실리콘밸리 테스트베드 구축…엔비디아·AMD 동시 겨냥 - CWN",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fS0t5ZTBUaFd3Yzdxb0ktT2dNcDJUd1RkS2NBOHFPWEZxYmJxTk04NmhTVTlDdVJmMEdGMkh2ZHNjdm5SN2lCY0ExSXMzcDNIMjkwNGY5OHhFUHZBTWdzLXhR?oc=5",
-    "published": "2026-12-22 19:34",
-    "timestamp": 1797935647,
-    "summary": "SK하이닉스가 AI 칩 성능 최적화를 위한 테스트베드를 실리콘밸리에 구축했다. 해당 시설은 엔비디아와 AMD를 겨냥한다."
-  },
-  {
     "company": "Intel",
     "title": "인텔, 중국서 200억 달러 이상 규모 AI 칩 구매 약속 확보 가능성 — 보도 - Investing.com 한국어",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91MTJCY296WngxQ0lUWm1rMGtzNnNzb3VabEJjakFDY3hIdXNsa0dCWVEyYWIwNnRGRURNd05MaGdQY01HajVPdGk1cjNJSElESzdCTGFBSlE0M293VU9scWtsbnQwbk9WelVoMVJiaHE?oc=5",
@@ -2150,14 +2190,6 @@
     "published": "2026-12-22 07:47",
     "timestamp": 1797893256,
     "summary": "오픈AI가 차세대 모델 'GPT-에이다'를 공개했으며, 해당 모델은 반도체 설계 및 개발 현장에 우선 투입될 예정이다."
-  },
-  {
-    "company": "Intel",
-    "title": "아트뮤, 인텔 인증 80Gbps 썬더볼트5 도킹스테이션 출시 - 미디어데일",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1elQtOUdBN05ycFFDTzFhZHdPQXRQbFptcFBuSHhRa095RmtGaFRablhnMWJsWEVTM1E1eUdsQjlCT3pESmdFM005dmxmbF9LbWdOc0d1WW9MNUdXbDJOaEpFR2ZNWXFsTmRn?oc=5",
-    "published": "2026-12-22 07:06",
-    "timestamp": 1797890769,
-    "summary": "아트뮤가 인텔 인증을 받은 80Gbps 썬더볼트5 도킹스테이션을 출시했다."
   },
   {
     "company": "TSMC",
@@ -3912,14 +3944,6 @@
     "summary": "ST마이크로일렉트로닉스가 아마존과 수십억 달러 규모의 공급 계약을 체결했다. AI 데이터센터용 레이저를 공급할 예정이다."
   },
   {
-    "company": "딥엑스",
-    "title": "“머릿속 AI를 현실로!”…딥엑스, 대학생 피지컬 AI 경진대회 개최 - 올포칩",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZ0hZRkE3OFZGQzE2UWFsN2lJeE1adGp3bm52WmpTcXJGRjZLVERmclpsVzJhQ2NRM1JpQ01VYlpfTXdsUU5Eb25QbzdRZTIwbWt6V1ZVTE4yZ2JDNmp4QVNteDVtZw?oc=5",
-    "published": "2026-12-17 03:01",
-    "timestamp": 1797444093,
-    "summary": "딥엑스가 대학생을 대상으로 피지컬 AI 경진대회를 개최한다."
-  },
-  {
     "company": "Amazon",
     "title": "아마존, ST마이크로와 수십억달러 AI 데이터센터용 레이저칩 공급 계약 - 글로벌이코노믹",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTdrSklWN2Q2LUVOczhNYl9kUWZuMi1FaXZhXy1TbkFDTnF5X3E4MElkOW9rZzlQRUdsbE9GUGdCZFNyUkVLRXhoMkRXa0wtVEZhLWx0SVFqYlpaeFFPUWVqd2ROVUpXWVozLUp4Z21kVlVPRVV6Sk14bU51cVlIQ3Zn?oc=5",
@@ -4518,14 +4542,6 @@
     "published": "2026-12-15 10:49",
     "timestamp": 1797299378,
     "summary": "동운아나텍이 삼성전자 출신의 이창엽 부사장을 영입했다."
-  },
-  {
-    "company": "Qualcomm",
-    "title": "[CES2027] 퀄컴 아몬 CEO, 첫 CES 파운드리 기조연설… 개막일 오전 10시 40분 - K-EnterTech Hub",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54bUdJdHNnUEs5ZV9oQTVXaVQ0Nm5SbkkwRTBfQXhmR1BtMHVzbWhrVWM2UGJBaHlyMGtHcm82TVRHWVNuSTdnVE1QSWt0bDdZeWNDQXJPR2I0d2Jvei00a2Y3Y0tIbG5wWmFuOUEyNmI?oc=5",
-    "published": "2026-12-15 10:11",
-    "timestamp": 1797297071,
-    "summary": "퀄컴의 아몬 CEO가 CES 2027 개막일 오전 10시 40분에 첫 파운드리 기조연설을 진행한다."
   },
   {
     "company": "MediaTek",
@@ -7254,29 +7270,5 @@
     "published": "2026-11-27 09:20",
     "timestamp": 1795738857,
     "summary": "Kioxia의 GP2 SSD는 GP1 대비 약 두 배인 18만 IOPS를 달성했습니다. 해당 제품의 샘플은 2027년 말까지 출시될 예정입니다."
-  },
-  {
-    "company": "Samsung Foundry",
-    "title": "美 암바렐라, 삼성 파운드리와 두 번째 2나노 AI칩 내놓는다 - 서울경제",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NdU1VV0RzZ09wb2x1eXFsUWpqaVdGcERLdkZpQlNNT0RXT284TkhyNHRZNG44a0t5R3FhMFFHcWtsZUpfYWN0cDM5LS03ZWJteGfSAVNBVV95cUxPZl9EczZMeUw5V0FuWk9rVjVQQlFRM2ZOcmxZcjJmQTFhbE5SbDZXcHNLZnlhTXVnaWxpNjFtTEpxaFczZTZvRk5iRmp1bXRkZFE1MA?oc=5",
-    "published": "2026-11-27 06:30",
-    "timestamp": 1795728600,
-    "summary": "미국 암바렐라가 삼성 파운드리의 2나노 공정을 활용해 두 번째 AI 칩을 생산한다."
-  },
-  {
-    "company": "보스반도체",
-    "title": "[Tomorrow is decacorn] [보스반도체] 차량용 AI 가속기 시장 공략…“독일·중국 완성차 평가 돌입” - 비즈니스리포트",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmSUxhVzhNcjFXMWZhalZJNXNETWNxWlFuZG5vR2d3UE9aT2Q3by1XVzhCWUtsSEI0TkxGemlzYU0tRllYN0Y5YlpqU3FEMEF1QU14Q3pFWFRvNDFVbG5rV2lPNjE2eFhjSjItSGZHQQ?oc=5",
-    "published": "2026-11-27 06:05",
-    "timestamp": 1795727100,
-    "summary": "보스반도체가 차량용 AI 가속기 시장을 공략하고 있으며, 독일과 중국 완성차 업체를 대상으로 제품 평가를 진행하고 있다."
-  },
-  {
-    "company": "Silicon Labs",
-    "title": "실리콘랩스, ‘2026 APAC Tech Talks’ 한국어 시리즈에서 Matter 인증 관련 기술 세션 진행 - 올포칩",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MRkNSbzR3cVg2ZlhxdDNpYVdjUHdxcU1uQ3U5S3ZHeWtpdlRlazRnTldFdE1menZORkdGRWZHX2V4TWFQN0xTa3ktMzJ0Wm1EbjJiTTVJalFSNVpRdXR4bw?oc=5",
-    "published": "2026-11-27 05:23",
-    "timestamp": 1795724620,
-    "summary": "실리콘랩스가 '2026 APAC Tech Talks' 한국어 시리즈를 통해 Matter 인증 관련 기술 세션을 진행한다."
   }
 ]
